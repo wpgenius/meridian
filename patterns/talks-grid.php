@@ -32,7 +32,11 @@ $meridian_talks = array(
 <!-- /wp:group -->
 
 <!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|8","left":"var:preset|spacing|6"}}}} -->
-<div class="wp-block-columns"><?php foreach ( $meridian_talks as $meridian_talk ) : ?><!-- wp:column -->
+<div class="wp-block-columns">
+<?php
+foreach ( $meridian_talks as $meridian_talk ) :
+	?>
+<!-- wp:column -->
 <div class="wp-block-column"><!-- wp:group {"className":"meridian-card","style":{"border":{"radius":"8px","width":"1px"},"spacing":{"blockGap":"0"}},"backgroundColor":"white","borderColor":"neutral-200","layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
 <div class="wp-block-group meridian-card has-border-color has-neutral-200-border-color has-white-background-color has-background" style="border-width:1px;border-radius:8px"><!-- wp:embed {"type":"video","providerNameSlug":"youtube","responsive":true} /-->
 
@@ -46,6 +50,10 @@ $meridian_talks = array(
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
-<!-- /wp:column --><?php endforeach; ?></div>
+<!-- /wp:column -->
+	<?php
+endforeach;
+?>
+</div>
 <!-- /wp:columns --></div>
 <!-- /wp:group -->

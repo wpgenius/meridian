@@ -36,7 +36,11 @@ $meridian_cards = array(
 <!-- /wp:group -->
 
 <!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|6","left":"var:preset|spacing|6"}}}} -->
-<div class="wp-block-columns"><?php foreach ( $meridian_cards as $meridian_card ) : ?><!-- wp:column -->
+<div class="wp-block-columns">
+<?php
+foreach ( $meridian_cards as $meridian_card ) :
+	?>
+<!-- wp:column -->
 <div class="wp-block-column"><!-- wp:group {"className":"meridian-card","style":{"border":{"radius":"8px","width":"1px"},"spacing":{"padding":{"top":"var:preset|spacing|6","bottom":"var:preset|spacing|6","left":"var:preset|spacing|6","right":"var:preset|spacing|6"},"blockGap":"var:preset|spacing|3"},"dimensions":{"minHeight":"100%"}},"backgroundColor":"white","borderColor":"neutral-200","layout":{"type":"flex","orientation":"vertical","verticalAlignment":"top"}} -->
 <div class="wp-block-group meridian-card has-border-color has-neutral-200-border-color has-white-background-color has-background" style="border-width:1px;border-radius:8px;min-height:100%;padding-top:var(--wp--preset--spacing--6);padding-right:var(--wp--preset--spacing--6);padding-bottom:var(--wp--preset--spacing--6);padding-left:var(--wp--preset--spacing--6)"><!-- wp:heading {"level":3,"textColor":"primary","fontSize":"md"} -->
 <h3 class="wp-block-heading has-primary-color has-text-color has-md-font-size"><?php echo esc_html( $meridian_card['title'] ); ?></h3>
@@ -46,6 +50,10 @@ $meridian_cards = array(
 <p class="has-neutral-600-color has-text-color has-sm-font-size"><?php echo esc_html( $meridian_card['text'] ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
-<!-- /wp:column --><?php endforeach; ?></div>
+<!-- /wp:column -->
+	<?php
+endforeach;
+?>
+</div>
 <!-- /wp:columns --></div>
 <!-- /wp:group -->

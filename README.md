@@ -1,5 +1,10 @@
 # Meridian WordPress Block Theme
 
+[![Latest release](https://img.shields.io/github/v/release/wpgenius/meridian)](https://github.com/wpgenius/meridian/releases/latest)
+[![CI](https://github.com/wpgenius/meridian/actions/workflows/ci.yml/badge.svg)](https://github.com/wpgenius/meridian/actions/workflows/ci.yml)
+[![Release](https://github.com/wpgenius/meridian/actions/workflows/release.yml/badge.svg)](https://github.com/wpgenius/meridian/actions/workflows/release.yml)
+[![License: GPL v2+](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
+
 A clean, professional personal brand block theme for thought leaders, coaches, and executives.
 
 [![Live Preview](https://img.shields.io/badge/Live%20Preview-Try%20in%20Playground-3858e9?style=for-the-badge&logo=wordpress)](https://playground.wordpress.net/#%7B%22steps%22%3A%5B%7B%22step%22%3A%22installTheme%22%2C%22themeZipFile%22%3A%7B%22resource%22%3A%22url%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fwpgenius%2Fmeridian%2Freleases%2Flatest%2Fdownload%2Fmeridian.zip%22%7D%2C%22options%22%3A%7B%22activate%22%3Atrue%7D%7D%5D%7D)
@@ -38,11 +43,29 @@ git clone https://github.com/wpgenius/meridian.git wp-content/themes/meridian
 ```bash
 git clone https://github.com/wpgenius/meridian.git
 cd meridian
+cp .env.example .env   # local database settings; edit if needed
 docker compose up -d
 ```
 WordPress runs at `http://localhost:8080`. The repo root mounts live into the container as the theme — no restart needed when you edit theme files.
 
 Activate the theme from **Appearance > Themes** in either case.
+
+## How changes ship
+
+```
+issue  →  branch  →  pull request (Closes #N)  →  squash merge to main  →  automatic release  →  deploy (if enabled)
+```
+
+- **`main` is protected.** Changes go through pull requests, merged with squash. Repository admins can still bypass the rules.
+- **Every PR closes an issue.** The *Linked issue* check fails a PR whose description has no `Closes #N`. One request with several changes = one issue per change, delivered in one PR.
+- **CI** runs on every PR and must pass before merging: PHP 7.4–8.5 syntax, PHPCS (WordPress Coding Standards and PHPCompatibility), PHPStan and CSS lint.
+- **Releases are automatic.** On each merge to `main`, the [Release workflow](.github/workflows/release.yml):
+  1. releases only if the theme zip would change (everything [`.distignore`](.distignore) doesn't exclude, compared with the last release). Docs, CI and config changes don't release;
+  2. bumps the version: patch by default, or minor/major with the `release:minor` / `release:major` label on the PR;
+  3. writes the new version into `style.css` and a changelog entry into `readme.txt`, and commits that to `main`;
+  4. tags the commit and publishes a GitHub release with `meridian.zip`. That zip is what you upload to WordPress.org.
+- **Changelog lines are the closed issues' titles**, prefixed by their type label (`security`, `enhancement`, `bug`/`fix`, `maintenance`). `changelog:skip` hides a dev-only issue's line; `release:skip` on a PR holds a change back until the next release.
+- **Deploys are off.** The [Deploy workflow](.github/workflows/deploy.yml) runs only while the repo variable `DEPLOY_ENABLED` is `true`, to the target in `DEPLOY_METHOD` (`ftps` or `ssh`; the `wporg` method is for plugins only).
 
 ## Fonts
 
@@ -73,7 +96,8 @@ To edit the sidebar:
 ```
 meridian/                   ← repo root = the theme (https://github.com/wpgenius/meridian)
 ├── .docker/uploads.ini     # PHP upload config for Docker
-├── .github/                # Playground blueprint + release workflow
+├── .github/                # Workflows (CI, release, deploy, linked issue), scripts, issue forms, Playground blueprint
+├── bin/setup-github.sh     # Applies the GitHub settings (labels, ruleset, deploy key)
 ├── assets/
 │   ├── css/theme.css       # Styles theme.json can't express (front end + editor)
 │   ├── fonts/              # Bundled Inter + DM Serif Display (OFL)
@@ -88,7 +112,9 @@ meridian/                   ← repo root = the theme (https://github.com/wpgeni
 ├── styles/                 # Style variations (none yet)
 ├── templates/              # index, single, page, archive, search, 404,
 │                           # page-landing, no-sidebar, full-width
+├── composer.json, package.json  # Dev tools: PHPCS, PHPStan, stylelint
 ├── functions.php
+├── phpcs.xml.dist, phpstan.neon.dist
 ├── readme.txt              # WordPress.org readme
 ├── screenshot.png          # Theme preview (1200×900)
 ├── style.css               # Theme header

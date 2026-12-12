@@ -30,11 +30,12 @@ Keep the theme's scope in mind: Meridian is intentionally focused on personal br
 
 ## Submitting a Pull Request
 
-1. **Fork** the repository and create a feature branch from `main`.
-2. Make your changes following the coding standards below.
-3. Test against the latest stable WordPress release.
-4. Open a PR against `main` with a clear description of what changed and why.
-5. Add yourself to `CONTRIBUTORS.md` and, if the change is user-facing, add an entry to `CHANGELOG.md` under `[Unreleased]`.
+1. **Open an issue first** describing the change (one issue per change), or pick an existing one.
+2. **Fork** the repository and create a branch from `main`.
+3. Make your changes following the coding standards below, and run the checks locally (see *Local Development*).
+4. Test against the latest stable WordPress release.
+5. Open a PR against `main` whose description says `Closes #N` for each issue. The *Linked issue* and *CI* checks must pass before it can be merged.
+6. Add yourself to `CONTRIBUTORS.md`. Don't edit the version or the `readme.txt` changelog: the release workflow writes them from the closed issues' titles when the PR is merged.
 
 PRs are reviewed by the maintainer. Small focused changes are easier to review and merge than large catch-all PRs.
 
@@ -85,12 +86,24 @@ PRs are reviewed by the maintainer. Small focused changes are easier to review a
 ```bash
 git clone https://github.com/wpgenius/meridian.git
 cd meridian
+cp .env.example .env
 docker compose up -d
 ```
 
 WordPress runs at `http://localhost:8080`. The repo root mounts live into the container — file changes appear immediately without a restart.
 
 Activate the theme from **Appearance > Themes** after first boot.
+
+Checks (the same ones CI runs on every PR):
+
+```bash
+composer install
+composer lint      # PHP syntax
+composer phpcs     # WordPress Coding Standards
+composer phpstan   # static analysis
+npm install
+npm run lint       # CSS lint (Node version in .nvmrc)
+```
 
 ---
 

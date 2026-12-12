@@ -1,0 +1,18 @@
+{
+	"name": "meridian",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Meridian: a personal brand block theme for thought leaders, coaches and executives.",
+	"license": "GPL-2.0-or-later",
+	"engines": {
+		"node": "^20.19.0 || >=22.12.0"
+	},
+	"scripts": {
+		"lint": "npm run lint:css",
+		"lint:css": "wp-scripts lint-style \"assets/css/**/*.css\"",
+		"format": "wp-scripts format assets"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^37.1.0"
+	}
+}

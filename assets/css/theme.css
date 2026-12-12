@@ -34,6 +34,7 @@
 
 /* Two-column layout: sticky sidebar on wide screens */
 @media (min-width: 782px) {
+
 	.site-layout__sidebar {
 		position: sticky;
 		top: calc(var(--wp-admin--admin-bar--height, 0px) + 6rem);
@@ -47,6 +48,7 @@
 }
 
 @media (max-width: 781px) {
+
 	.site-sidebar {
 		border-block-end: 1px solid var(--wp--preset--color--neutral-200);
 	}
@@ -133,6 +135,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+
 	.meridian-card,
 	.meridian-accent-card {
 		transition: none;
