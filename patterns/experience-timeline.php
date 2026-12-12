@@ -42,7 +42,11 @@ $meridian_roles = array(
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"meridian-timeline","style":{"spacing":{"blockGap":"var:preset|spacing|8"}},"layout":{"type":"flex","orientation":"vertical"}} -->
-<div class="wp-block-group meridian-timeline"><?php foreach ( $meridian_roles as $meridian_role ) : ?><!-- wp:group {"className":"meridian-timeline__item","style":{"spacing":{"blockGap":"var:preset|spacing|2"}},"layout":{"type":"flex","orientation":"vertical"}} -->
+<div class="wp-block-group meridian-timeline">
+<?php
+foreach ( $meridian_roles as $meridian_role ) :
+	?>
+<!-- wp:group {"className":"meridian-timeline__item","style":{"spacing":{"blockGap":"var:preset|spacing|2"}},"layout":{"type":"flex","orientation":"vertical"}} -->
 <div class="wp-block-group meridian-timeline__item"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|2"}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"lg"} -->
 <h3 class="wp-block-heading has-lg-font-size"><?php echo esc_html( $meridian_role['role'] ); ?></h3>
@@ -60,6 +64,10 @@ $meridian_roles = array(
 <!-- wp:paragraph {"textColor":"neutral-700","fontSize":"sm"} -->
 <p class="has-neutral-700-color has-text-color has-sm-font-size"><?php echo esc_html( $meridian_role['summary'] ); ?></p>
 <!-- /wp:paragraph --></div>
-<!-- /wp:group --><?php endforeach; ?></div>
+<!-- /wp:group -->
+	<?php
+endforeach;
+?>
+</div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->

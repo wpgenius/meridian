@@ -34,7 +34,11 @@ $meridian_publications = array(
 <!-- /wp:group -->
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|5"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
-<div class="wp-block-group"><?php foreach ( $meridian_publications as $meridian_publication ) : ?><!-- wp:group {"className":"meridian-accent-card","style":{"spacing":{"padding":{"top":"var:preset|spacing|5","bottom":"var:preset|spacing|5","left":"var:preset|spacing|6","right":"var:preset|spacing|6"},"blockGap":"var:preset|spacing|2"}},"backgroundColor":"white","layout":{"type":"flex","orientation":"vertical"}} -->
+<div class="wp-block-group">
+<?php
+foreach ( $meridian_publications as $meridian_publication ) :
+	?>
+<!-- wp:group {"className":"meridian-accent-card","style":{"spacing":{"padding":{"top":"var:preset|spacing|5","bottom":"var:preset|spacing|5","left":"var:preset|spacing|6","right":"var:preset|spacing|6"},"blockGap":"var:preset|spacing|2"}},"backgroundColor":"white","layout":{"type":"flex","orientation":"vertical"}} -->
 <div class="wp-block-group meridian-accent-card has-white-background-color has-background" style="padding-top:var(--wp--preset--spacing--5);padding-right:var(--wp--preset--spacing--6);padding-bottom:var(--wp--preset--spacing--5);padding-left:var(--wp--preset--spacing--6)"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"600","textTransform":"uppercase","letterSpacing":"0.06em"}},"textColor":"neutral-600","fontSize":"xs"} -->
 <p class="has-neutral-600-color has-text-color has-xs-font-size" style="font-weight:600;letter-spacing:0.06em;text-transform:uppercase"><?php echo esc_html( $meridian_publication['type'] ); ?></p>
 <!-- /wp:paragraph -->
@@ -52,6 +56,10 @@ $meridian_publications = array(
 <div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-xs-font-size has-custom-font-size wp-element-button"><?php esc_html_e( 'Read more', 'meridian' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
-<!-- /wp:group --><?php endforeach; ?></div>
+<!-- /wp:group -->
+	<?php
+endforeach;
+?>
+</div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
