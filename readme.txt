@@ -56,7 +56,7 @@ Yes. When editing a page or post, open the Template setting and choose "No Sideb
 
 == Changelog ==
 
-= 1.0.0 =
+= 1.0.0 - 2026-12-12 =
 * Initial release.
 
 == Copyright ==
