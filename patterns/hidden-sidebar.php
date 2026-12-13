@@ -8,34 +8,64 @@
  */
 
 ?>
-<!-- wp:group {"tagName":"aside","className":"site-sidebar","style":{"spacing":{"padding":{"top":"var:preset|spacing|8","bottom":"var:preset|spacing|8"},"blockGap":"var:preset|spacing|6"}},"layout":{"type":"flex","orientation":"vertical"}} -->
-<aside class="wp-block-group site-sidebar" style="padding-top:var(--wp--preset--spacing--8);padding-bottom:var(--wp--preset--spacing--8)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|4"}},"layout":{"type":"flex","orientation":"vertical"}} -->
-<div class="wp-block-group"><!-- wp:site-logo {"width":120,"className":"is-style-rounded"} /-->
+<!-- wp:group {"className":"meridian-sidebar__inner","style":{"spacing":{"padding":{"top":"var:preset|spacing|8","bottom":"var:preset|spacing|8","left":"var:preset|spacing|8","right":"var:preset|spacing|8"},"blockGap":"var:preset|spacing|6"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
+<div class="wp-block-group meridian-sidebar__inner" style="padding-top:var(--wp--preset--spacing--8);padding-right:var(--wp--preset--spacing--8);padding-bottom:var(--wp--preset--spacing--8);padding-left:var(--wp--preset--spacing--8)"><!-- wp:group {"className":"meridian-sidebar__brand","style":{"spacing":{"blockGap":"var:preset|spacing|1"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
+<div class="wp-block-group meridian-sidebar__brand"><!-- wp:group {"className":"meridian-sidebar__top","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|4"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"top"}} -->
+<div class="wp-block-group meridian-sidebar__top" style="margin-bottom:var(--wp--preset--spacing--4)"><!-- wp:site-logo {"width":88} /-->
 
-<!-- wp:site-title {"level":0,"fontSize":"xl"} /-->
-
-<!-- wp:site-tagline {"textColor":"neutral-600","fontSize":"sm"} /--></div>
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"tagName":"button","className":"meridian-theme-toggle"} -->
+<div class="wp-block-button meridian-theme-toggle"><button type="button" class="wp-block-button__link wp-element-button"><?php esc_html_e( 'Switch colour mode', 'meridian' ); ?></button></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
 <!-- /wp:group -->
 
-<!-- wp:separator {"backgroundColor":"neutral-200","className":"is-style-wide"} -->
-<hr class="wp-block-separator has-text-color has-neutral-200-color has-alpha-channel-opacity has-neutral-200-background-color has-background is-style-wide"/>
+<!-- wp:site-title {"level":0} /-->
+
+<!-- wp:site-tagline /--></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"meridian-sidebar__about","style":{"spacing":{"blockGap":"var:preset|spacing|4"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
+<div class="wp-block-group meridian-sidebar__about"><!-- wp:pattern {"slug":"meridian/status-card"} /-->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"width":100,"className":"meridian-icon-calendar"} -->
+<div class="wp-block-button has-custom-width wp-block-button__width-100 meridian-icon-calendar"><a class="wp-block-button__link wp-element-button" href="#"><?php esc_html_e( 'Book a discovery call', 'meridian' ); ?></a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
 <!-- /wp:separator -->
 
-<!-- wp:paragraph {"textColor":"neutral-700","fontSize":"sm"} -->
-<p class="has-neutral-700-color has-text-color has-sm-font-size"><?php esc_html_e( 'Introduce yourself in a few sentences: who you are, who you help and how. Edit this text in the Site Editor under Patterns › Template Parts › Sidebar.', 'meridian' ); ?></p>
+<!-- wp:navigation {"className":"meridian-sidebar-nav","layout":{"type":"flex","orientation":"vertical"}} /-->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<!-- /wp:separator -->
+
+<!-- wp:group {"className":"meridian-sidebar__contact","style":{"spacing":{"blockGap":"var:preset|spacing|5"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
+<div class="wp-block-group meridian-sidebar__contact"><!-- wp:group {"className":"meridian-contact","style":{"spacing":{"blockGap":"var:preset|spacing|2"}},"textColor":"muted","fontSize":"sm","layout":{"type":"flex","orientation":"vertical"}} -->
+<div class="wp-block-group meridian-contact has-muted-color has-text-color has-sm-font-size"><!-- wp:paragraph {"className":"meridian-icon-mail"} -->
+<p class="meridian-icon-mail"><a href="mailto:hello@example.com">hello@example.com</a></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|3"}},"layout":{"type":"flex","orientation":"vertical"}} -->
-<div class="wp-block-group"><!-- wp:heading {"level":2,"style":{"typography":{"fontWeight":"600","letterSpacing":"0.05em","textTransform":"uppercase"}},"textColor":"neutral-600","fontSize":"xs","fontFamily":"inter"} -->
-<h2 class="wp-block-heading has-neutral-600-color has-text-color has-inter-font-family has-xs-font-size" style="font-weight:600;letter-spacing:0.05em;text-transform:uppercase"><?php esc_html_e( 'Connect', 'meridian' ); ?></h2>
-<!-- /wp:heading -->
+<!-- wp:paragraph {"className":"meridian-icon-globe"} -->
+<p class="meridian-icon-globe"><a href="https://example.com">example.com</a></p>
+<!-- /wp:paragraph -->
 
-<!-- wp:social-links {"iconColor":"neutral-700","iconColorValue":"#374151","className":"is-style-logos-only","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|4"}}}} -->
-<ul class="wp-block-social-links has-icon-color is-style-logos-only"><!-- wp:social-link {"url":"#","service":"linkedin"} /-->
+<!-- wp:paragraph {"className":"meridian-icon-location"} -->
+<p class="meridian-icon-location"><?php esc_html_e( 'Your city, Country', 'meridian' ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:social-links {"size":"has-small-icon-size","className":"is-style-meridian-boxed"} -->
+<ul class="wp-block-social-links has-small-icon-size is-style-meridian-boxed"><!-- wp:social-link {"url":"#","service":"linkedin"} /-->
 
 <!-- wp:social-link {"url":"#","service":"x"} /-->
 
-<!-- wp:social-link {"url":"#","service":"youtube"} /--></ul>
+<!-- wp:social-link {"url":"#","service":"github"} /--></ul>
 <!-- /wp:social-links --></div>
-<!-- /wp:group --></aside>
+<!-- /wp:group --></div>
 <!-- /wp:group -->

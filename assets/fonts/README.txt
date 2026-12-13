@@ -8,11 +8,13 @@ Inter (variable, weights 100–900)
 - inter-latin-wght-normal.woff2, inter-latin-ext-wght-normal.woff2
 - Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
 - License: SIL Open Font License 1.1 (see inter-OFL.txt)
+- Source: Fontsource (https://fontsource.org), version 5.1.0.
 
-DM Serif Display (400 regular and italic)
-- dm-serif-display-latin-400-*.woff2, dm-serif-display-latin-ext-400-*.woff2
-- Copyright 2014-2017 Adobe Systems Incorporated, Copyright 2019 Google LLC
-- License: SIL Open Font License 1.1 (see dm-serif-display-OFL.txt)
+Fraunces (variable, weights 100–900, optical size 9–144, regular and italic)
+- fraunces-latin-standard-*.woff2, fraunces-latin-ext-standard-*.woff2
+- Copyright 2020 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+- License: SIL Open Font License 1.1 (see fraunces-OFL.txt)
+- Source: Fontsource (https://fontsource.org), @fontsource-variable/fraunces 5.3.2,
+  "standard" axes (wght and opsz).
 
-The .woff2 files are the Latin and Latin Extended subsets published by
-Fontsource (https://fontsource.org), version 5.1.0.
+All files are the Latin and Latin Extended subsets.

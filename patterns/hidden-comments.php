@@ -18,7 +18,7 @@
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|1"}},"layout":{"type":"flex","orientation":"vertical"}} -->
 <div class="wp-block-group"><!-- wp:comment-author-name {"style":{"typography":{"fontWeight":"600"}},"fontSize":"sm"} /-->
 
-<!-- wp:comment-date {"textColor":"neutral-600","fontSize":"xs"} /-->
+<!-- wp:comment-date {"fontSize":"xs"} /-->
 
 <!-- wp:comment-content {"fontSize":"sm"} /-->
 

@@ -1,7 +1,9 @@
-<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+<!-- wp:group {"className":"meridian-shell","layout":{"type":"default"}} -->
+<div class="wp-block-group meridian-shell"><!-- wp:template-part {"slug":"sidebar","tagName":"header","className":"meridian-sidebar"} /-->
 
-<!-- wp:group {"tagName":"main","className":"site-main","style":{"spacing":{"padding":{"top":"var:preset|spacing|24","bottom":"var:preset|spacing|24"}},"dimensions":{"minHeight":"60vh"}},"layout":{"type":"constrained"}} -->
-<main class="wp-block-group site-main" style="min-height:60vh;padding-top:var(--wp--preset--spacing--24);padding-bottom:var(--wp--preset--spacing--24)"><!-- wp:pattern {"slug":"meridian/hidden-404"} /--></main>
+<!-- wp:group {"tagName":"main","className":"meridian-main","layout":{"type":"constrained"}} -->
+<main class="wp-block-group meridian-main"><!-- wp:pattern {"slug":"meridian/hidden-404"} /--></main>
 <!-- /wp:group -->
 
-<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
+<!-- wp:template-part {"slug":"footer","tagName":"footer","className":"meridian-footer"} /--></div>
+<!-- /wp:group -->
