@@ -1,0 +1,24 @@
+/**
+ * Meridian editor-only styles.
+ *
+ * In the editor the colour mode toggle shows its label, so it can be found
+ * and edited. On the front end it is an icon button.
+ *
+ * @package Meridian
+ */
+
+.meridian-theme-toggle {
+	display: block;
+}
+
+.meridian-theme-toggle .wp-block-button__link {
+	width: auto;
+	padding: 0 0.6rem 0 2rem;
+	overflow: visible;
+	font-size: var(--wp--preset--font-size--xs);
+	text-indent: 0;
+}
+
+.meridian-theme-toggle .wp-block-button__link::before {
+	inset: 0 auto 0 0.6rem;
+}

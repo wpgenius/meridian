@@ -10,10 +10,10 @@ if ( ! function_exists( 'meridian_setup' ) ) :
 	 * Sets up theme defaults.
 	 *
 	 * Block themes get most theme supports automatically, so only the
-	 * shared stylesheet is added to the editor here.
+	 * stylesheets for the editor are added here.
 	 */
 	function meridian_setup() {
-		add_editor_style( 'assets/css/theme.css' );
+		add_editor_style( array( 'assets/css/theme.css', 'assets/css/editor.css' ) );
 	}
 endif;
 add_action( 'after_setup_theme', 'meridian_setup' );

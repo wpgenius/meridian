@@ -380,6 +380,16 @@ body {
 	font-size: var(--wp--preset--font-size--lg);
 }
 
+/* The sidebar call to action fills the sidebar width. */
+.meridian-sidebar__about .wp-block-button {
+	flex: 1 1 100%;
+}
+
+.meridian-sidebar__about .wp-block-button__link {
+	justify-content: center;
+	width: 100%;
+}
+
 /* Status card dot */
 .meridian-dot::before {
 	content: "";

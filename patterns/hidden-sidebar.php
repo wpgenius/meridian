@@ -29,8 +29,8 @@
 <div class="wp-block-group meridian-sidebar__about"><!-- wp:pattern {"slug":"meridian/status-card"} /-->
 
 <!-- wp:buttons -->
-<div class="wp-block-buttons"><!-- wp:button {"width":100,"className":"meridian-icon-calendar"} -->
-<div class="wp-block-button has-custom-width wp-block-button__width-100 meridian-icon-calendar"><a class="wp-block-button__link wp-element-button" href="#"><?php esc_html_e( 'Book a discovery call', 'meridian' ); ?></a></div>
+<div class="wp-block-buttons"><!-- wp:button {"className":"meridian-icon-calendar"} -->
+<div class="wp-block-button meridian-icon-calendar"><a class="wp-block-button__link wp-element-button" href="#"><?php esc_html_e( 'Book a discovery call', 'meridian' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
