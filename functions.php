@@ -152,17 +152,18 @@ if ( ! function_exists( 'meridian_mark_current_post' ) ) :
 	/**
 	 * Marks the post being read in the reader pane's post list.
 	 *
-	 * Inside a Query Loop the global post is the listed post, so a Post Title
-	 * that matches the single post being viewed gets a class and
-	 * aria-current, and the list can highlight it.
+	 * A Post Title whose post is the single post being viewed gets a class,
+	 * and its link gets aria-current, so the reader pane's list can
+	 * highlight it. The main title has no link and the class is unstyled
+	 * outside the list, so marking it too is harmless.
 	 *
 	 * @param string   $block_content The rendered Post Title block.
-	 * @param array    $block         The parsed block.
+	 * @param array    $block         The parsed block (unused).
 	 * @param WP_Block $instance      The block instance.
 	 * @return string
 	 */
 	function meridian_mark_current_post( $block_content, $block, $instance ) {
-		if ( ! is_singular() || ! isset( $instance->context['queryId'] ) ) {
+		if ( ! is_singular() ) {
 			return $block_content;
 		}
 

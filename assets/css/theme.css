@@ -153,12 +153,12 @@ body {
 	}
 
 	.meridian-shell > .meridian-sidebar,
-	.meridian-sidebar__inner {
+	.meridian-shell .meridian-sidebar__inner {
 		display: contents;
 	}
 
-	.meridian-sidebar__brand,
-	.meridian-sidebar-nav {
+	.meridian-shell .meridian-sidebar__brand,
+	.meridian-shell .meridian-sidebar-nav {
 		position: sticky;
 		top: var(--meridian-admin-bar);
 		z-index: 20;
@@ -168,12 +168,12 @@ body {
 		border-block-end: 1px solid var(--wp--preset--color--rule-2);
 	}
 
-	.meridian-sidebar__brand {
+	.meridian-shell .meridian-sidebar__brand {
 		grid-column: 1;
 		padding: var(--wp--preset--spacing--3) var(--wp--preset--spacing--5);
 	}
 
-	.meridian-sidebar-nav {
+	.meridian-shell .meridian-sidebar-nav {
 		grid-column: 2;
 		align-self: stretch;
 		padding-inline-end: var(--wp--preset--spacing--5);
@@ -184,20 +184,20 @@ body {
 		grid-column: 1 / -1;
 	}
 
-	.meridian-sidebar__about,
-	.meridian-sidebar__contact {
+	.meridian-shell .meridian-sidebar__about,
+	.meridian-shell .meridian-sidebar__contact {
 		grid-column: 1 / -1;
 		margin: 0 !important;
 		padding: var(--wp--preset--spacing--8) var(--wp--preset--spacing--6) 0;
 		background-color: var(--wp--preset--color--sidebar);
 	}
 
-	.meridian-sidebar__about {
+	.meridian-shell .meridian-sidebar__about {
 		grid-row: 3;
 		border-block-start: 1px solid var(--wp--preset--color--rule-2);
 	}
 
-	.meridian-sidebar__contact {
+	.meridian-shell .meridian-sidebar__contact {
 		grid-row: 4;
 		padding-block-end: var(--wp--preset--spacing--8);
 	}
@@ -252,17 +252,17 @@ body {
 /* Brand row on small screens: logo, name and colour toggle. */
 @media (max-width: 959px) {
 
-	.meridian-sidebar__brand {
-		display: flex;
+	.meridian-shell .meridian-sidebar__brand {
+		flex-direction: row;
 		align-items: center;
 		gap: var(--wp--preset--spacing--3);
 	}
 
-	.meridian-sidebar__brand > * {
+	.meridian-shell .meridian-sidebar__brand > * {
 		margin: 0 !important;
 	}
 
-	.meridian-sidebar__top {
+	.meridian-shell .meridian-sidebar__top {
 		display: contents;
 	}
 
@@ -276,13 +276,16 @@ body {
 @media (min-width: 960px) {
 
 	.meridian-sidebar-nav,
-	.meridian-sidebar-nav .wp-block-navigation__container,
 	.meridian-sidebar-nav .wp-block-navigation-item {
 		width: 100%;
 	}
 
-	.meridian-sidebar-nav .wp-block-navigation__container {
+	.meridian-sidebar-nav .wp-block-navigation__container,
+	.meridian-sidebar-nav .wp-block-page-list {
+		flex-direction: column;
 		gap: 2px;
+		align-items: stretch;
+		width: 100%;
 	}
 
 	.meridian-sidebar-nav .wp-block-navigation-item {
@@ -446,7 +449,12 @@ body {
 	gap: 2px;
 }
 
+.meridian-reader-list .wp-block-post-template > li > * {
+	margin: 0;
+}
+
 .meridian-reader-list .wp-block-post-template > li {
+	margin: 0;
 	padding: 0.6rem 0.8rem;
 	border-radius: 8px;
 	transition: background-color 0.15s ease;

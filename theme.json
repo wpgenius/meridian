@@ -324,39 +324,6 @@
 					"shadow": "0 6px 20px rgb(21 23 28 / 8%)"
 				}
 			]
-		},
-		"blocks": {
-			"core/button": {
-				"color": {
-					"palette": [
-						{
-							"slug": "base",
-							"color": "#fbfaf7",
-							"name": "Background"
-						},
-						{
-							"slug": "surface",
-							"color": "#ffffff",
-							"name": "Surface"
-						},
-						{
-							"slug": "contrast",
-							"color": "#15171c",
-							"name": "Ink"
-						},
-						{
-							"slug": "accent",
-							"color": "#8a5a1f",
-							"name": "Accent"
-						},
-						{
-							"slug": "accent-bg",
-							"color": "#f4ead8",
-							"name": "Accent tint"
-						}
-					]
-				}
-			}
 		}
 	},
 	"styles": {
@@ -380,7 +347,7 @@
 			"h1": {
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--fraunces)",
-					"fontSize": "var(--wp--preset--font-size--3xl)",
+					"fontSize": "var(--wp--preset--font-size--3-xl)",
 					"fontWeight": "500",
 					"lineHeight": "1.12",
 					"letterSpacing": "-0.02em"
@@ -594,7 +561,7 @@
 			"core/query-title": {
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--fraunces)",
-					"fontSize": "var(--wp--preset--font-size--3xl)",
+					"fontSize": "var(--wp--preset--font-size--3-xl)",
 					"fontWeight": "500",
 					"lineHeight": "1.12",
 					"letterSpacing": "-0.02em"
