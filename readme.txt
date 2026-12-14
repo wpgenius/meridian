@@ -61,6 +61,21 @@ Go to Appearance > Editor > Styles. Dark mode uses its own palette; it is in ass
 
 == Changelog ==
 
+= 1.1.0 - 2026-12-14 =
+
+* Enhancement: Adopt the new design system: warm palette, Fraunces + Inter, buttons and tags
+* Enhancement: Sidebar as header: full-height sticky left sidebar with a scrolling content column
+* Enhancement: Sidebar content: profile, availability card, CTA, icon navigation, contacts, social, newsletter
+* Enhancement: Dark mode that follows the OS, with a visitor toggle
+* Enhancement: Mobile: compact top bar with a menu button
+* Enhancement: Home page patterns in the new style
+* Enhancement: Page patterns: Work / Outcomes, Speaking, Now
+* Enhancement: Newsletter sign-up card pattern
+* Enhancement: Writing: blog index and archives as a clean post list
+* Enhancement: Single post: 3-pane reader template, with a 2-pane alternative
+* Enhancement: Minimal footer in the content column
+* Enhancement: Refresh theme assets for submission: screenshot, readme, translations, Playground demo
+
 = 1.0.0 - 2026-12-12 =
 * Initial release.
 
