@@ -3,7 +3,7 @@ Theme Name: Meridian
 Theme URI: https://github.com/wpgenius/meridian
 Author: mkrndmane
 Author URI: https://profiles.wordpress.org/mkrndmane/
-Description: Meridian is a clean, professional personal brand block theme for thought leaders, coaches and executives. A sticky profile sidebar sits beside your content, and ready-made patterns cover your bio, expertise, experience timeline, talks, publications and volunteering. Everything is editable in the Site Editor.
+Description: Meridian is a minimal personal brand block theme with the site header as a sidebar. A full-height sticky sidebar holds your name, an availability card, a call to action, an icon menu and your contact links, while your content scrolls beside it. It includes a light and a dark mode with a visitor toggle, a three-pane reader for blog posts, and ready-made pages for home, work, speaking and now. Everything is editable in the Site Editor.
 Version: 1.0.0
 Requires at least: 6.6
 Tested up to: 7.1
@@ -11,7 +11,7 @@ Requires PHP: 7.4
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: meridian
-Tags: blog, portfolio, two-columns, left-sidebar, custom-colors, custom-logo, custom-menu, editor-style, featured-images, full-site-editing, block-patterns, rtl-language-support, threaded-comments, translation-ready, wide-blocks
+Tags: blog, portfolio, two-columns, left-sidebar, custom-colors, custom-logo, custom-menu, editor-style, featured-images, full-site-editing, block-patterns, block-styles, rtl-language-support, threaded-comments, translation-ready, wide-blocks
 
 Meridian WordPress Theme, (C) 2024-2026 mkrndmane
 Meridian is distributed under the terms of the GNU GPL.

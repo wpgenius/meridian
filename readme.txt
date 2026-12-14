@@ -6,25 +6,26 @@ Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-A clean, professional personal brand block theme for thought leaders, coaches and executives.
+A minimal personal brand block theme with the site header as a sidebar.
 
 == Description ==
 
-Meridian is a block theme for personal brand websites — ideal for leadership coaches, executives, authors, speakers and consultants.
+Meridian is a block theme for personal brand websites: consultants, coaches, speakers, writers and independent professionals.
 
-A sticky profile sidebar (logo, site title, tagline, short bio and social links) sits beside your content on wide screens and stacks above it on mobile. Ready-made patterns help you build an about or landing page in minutes:
+The site header is a full-height sticky sidebar on the left. It holds your photo, name and tagline, an availability card, a call-to-action button, an icon menu and your contact links. Your content scrolls beside it in a calm reading column, and the footer sits at the end. On phones the sidebar becomes a slim bar with a menu button, and your details move below the content.
 
-* Hero Bio
-* Expertise Grid
-* Experience Timeline
-* Talks & Speaking
-* Publications List
-* Volunteering & Causes
-* Work With Me Call to Action
+Features:
 
-Templates included: Blog, Single Post, Page, Archive, Search and 404, plus three page templates you can pick per page: Landing Page (no title), No Sidebar and Full Width.
+* Light and dark mode. Dark mode follows the visitor's system setting, and a small toggle in the sidebar lets them switch and remembers the choice.
+* A three-pane reader for blog posts: the sidebar, a list of recent posts with the current one highlighted, and the post.
+* Ready-made pages you can pick when you create a page: Home, Work (case studies), Speaking and Now.
+* Section patterns: hero, services, toolkit tags, community highlights, testimonial, recent posts, next step, newsletter card, outcomes, talks, speaking topics, experience timeline and publications.
+* Block styles: Eyebrow and Pill and Badge for paragraphs, Card and Rows for groups, Dash for lists, Dashed for separators, Boxed for social icons.
+* Menu icons: add a class such as meridian-icon-home to a menu item (see the FAQ).
 
-Fonts (Inter and DM Serif Display) are bundled with the theme, so no requests are made to third-party font servers.
+Templates: Blog, Single Post (with post list), Page, Archive, Search and 404, plus "Page without title", "Wide page" and "Single post without post list".
+
+Fonts (Fraunces and Inter) are bundled with the theme, so no requests are made to third-party font servers.
 
 == Installation ==
 
@@ -38,21 +39,25 @@ Fonts (Inter and DM Serif Display) are bundled with the theme, so no requests ar
 
 No. Meridian works with WordPress core blocks and the Site Editor only.
 
-= How do I build a profile homepage? =
+= How do I build the home page? =
 
-Create a new page, choose the "Landing Page (no title)" template in the page settings, and insert patterns from the "Meridian: Hero & Bio" and "Meridian: Content" categories. Then go to Settings > Reading and set that page as your homepage.
+Go to Pages > Add New. In the pattern picker choose "Home page" (or insert it from the "Meridian: Pages" category). In the page settings pick the "Page without title" template, publish, then set the page as your homepage under Settings > Reading. The Work, Speaking and Now pages work the same way.
 
 = How do I edit the sidebar? =
 
-Go to Appearance > Editor > Patterns > Template Parts > Sidebar. The logo, site title and tagline come from your site settings; the bio text and social links can be edited directly.
+Go to Appearance > Editor > Patterns > Template Parts > Sidebar (site header). Your photo, name and tagline come from the Site Logo, Site Title and Tagline settings. The availability card, button, contact links and social icons can be edited directly. To remove the colour mode toggle, delete its button.
+
+= How do I add icons to menu items? =
+
+Select a menu item in the Navigation block, open Advanced and add one of these classes: meridian-icon-home, meridian-icon-work, meridian-icon-speaking, meridian-icon-writing, meridian-icon-now, meridian-icon-about, meridian-icon-mail, meridian-icon-globe, meridian-icon-location, meridian-icon-calendar, meridian-icon-chat, meridian-icon-arrow or meridian-icon-external. The same classes work on Buttons and Paragraphs.
+
+= How do I add a newsletter form? =
+
+Insert the "Newsletter card" pattern and replace its button with the form block from your newsletter plugin. The card styles the email field and button to match.
 
 = How do I change the colors and fonts? =
 
-Go to Appearance > Editor > Styles.
-
-= Can I use a page without the sidebar? =
-
-Yes. When editing a page or post, open the Template setting and choose "No Sidebar" or "Full Width".
+Go to Appearance > Editor > Styles. Dark mode uses its own palette; it is in assets/css/dark.css.
 
 == Changelog ==
 
@@ -76,22 +81,22 @@ GNU General Public License for more details.
 
 == Resources ==
 
+Fraunces
+* Copyright 2020 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+* License: SIL Open Font License, Version 1.1
+* License URI: https://openfontlicense.org
+* Source: https://fontsource.org/fonts/fraunces
+
 Inter
 * Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
 * License: SIL Open Font License, Version 1.1
 * License URI: https://openfontlicense.org
 * Source: https://fontsource.org/fonts/inter
 
-DM Serif Display
-* Copyright 2014-2017 Adobe Systems Incorporated, Copyright 2019 Google LLC
-* License: SIL Open Font License, Version 1.1
-* License URI: https://openfontlicense.org
-* Source: https://fontsource.org/fonts/dm-serif-display
-
-Avatar placeholder image (assets/images/avatar-placeholder.svg)
+Icons (in assets/css/theme.css)
 * Created for Meridian, (C) 2026 mkrndmane
 * License: GPLv2 or later
 
 Screenshot
-* Created for Meridian from the theme's own patterns and placeholder image, (C) 2026 mkrndmane
+* Created for Meridian from the theme's own patterns and placeholder text, (C) 2026 mkrndmane
 * License: GPLv2 or later

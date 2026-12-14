@@ -1,0 +1,45 @@
+/**
+ * Meridian dark mode.
+ *
+ * Overrides the colour presets from theme.json. It applies when the visitor
+ * picks dark with the toggle (data-theme="dark" on <html>), or when their
+ * system prefers dark and they haven't picked a mode. Loaded on the front
+ * end only, so the editor always shows the light palette.
+ *
+ * @package Meridian
+ */
+
+:root[data-theme="dark"] {
+	--wp--preset--color--base: #0e1117;
+	--wp--preset--color--sidebar: #161a23;
+	--wp--preset--color--surface: #1b1f29;
+	--wp--preset--color--contrast: #f1ece2;
+	--wp--preset--color--contrast-2: #d8d2c4;
+	--wp--preset--color--muted: #9a9fac;
+	--wp--preset--color--rule: #262c39;
+	--wp--preset--color--rule-2: #313847;
+	--wp--preset--color--accent: #d8a558;
+	--wp--preset--color--accent-soft: #e6b970;
+	--wp--preset--color--accent-bg: #2a251d;
+	--wp--preset--color--success: #4ab39c;
+	color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+
+	:root:not([data-theme]) {
+		--wp--preset--color--base: #0e1117;
+		--wp--preset--color--sidebar: #161a23;
+		--wp--preset--color--surface: #1b1f29;
+		--wp--preset--color--contrast: #f1ece2;
+		--wp--preset--color--contrast-2: #d8d2c4;
+		--wp--preset--color--muted: #9a9fac;
+		--wp--preset--color--rule: #262c39;
+		--wp--preset--color--rule-2: #313847;
+		--wp--preset--color--accent: #d8a558;
+		--wp--preset--color--accent-soft: #e6b970;
+		--wp--preset--color--accent-bg: #2a251d;
+		--wp--preset--color--success: #4ab39c;
+		color-scheme: dark;
+	}
+}

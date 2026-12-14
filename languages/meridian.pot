@@ -9,89 +9,119 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-13T20:26:37+00:00\n"
+"POT-Creation-Date: 2026-12-13T15:16:12+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: meridian\n"
 
 #. Theme Name of the theme
-#: style.css
+#: style.css:2
 msgid "Meridian"
 msgstr ""
 
 #. Theme URI of the theme
-#: style.css
+#: style.css:3
 msgid "https://github.com/wpgenius/meridian"
 msgstr ""
 
 #. Description of the theme
-#: style.css
-msgid "Meridian is a clean, professional personal brand block theme for thought leaders, coaches and executives. A sticky profile sidebar sits beside your content, and ready-made patterns cover your bio, expertise, experience timeline, talks, publications and volunteering. Everything is editable in the Site Editor."
+#: style.css:6
+msgid "Meridian is a minimal personal brand block theme with the site header as a sidebar. A full-height sticky sidebar holds your name, an availability card, a call to action, an icon menu and your contact links, while your content scrolls beside it. It includes a light and a dark mode with a visitor toggle, a three-pane reader for blog posts, and ready-made pages for home, work, speaking and now. Everything is editable in the Site Editor."
 msgstr ""
 
 #. Author of the theme
-#: style.css
+#: style.css:4
 msgid "mkrndmane"
 msgstr ""
 
 #. Author URI of the theme
-#: style.css
+#: style.css:5
 msgid "https://profiles.wordpress.org/mkrndmane/"
 msgstr ""
 
-#: functions.php:45
+#: functions.php:57
+msgid "Switch to dark mode"
+msgstr ""
+
+#: functions.php:58
+msgid "Switch to light mode"
+msgstr ""
+
+#: functions.php:85
+msgctxt "Block style"
+msgid "Eyebrow"
+msgstr ""
+
+#: functions.php:86
+msgctxt "Block style"
+msgid "Pill"
+msgstr ""
+
+#: functions.php:87
+msgctxt "Block style"
+msgid "Badge"
+msgstr ""
+
+#: functions.php:90
+msgctxt "Block style"
+msgid "Card"
+msgstr ""
+
+#: functions.php:91
+msgctxt "Block style"
+msgid "Rows"
+msgstr ""
+
+#: functions.php:94
+msgctxt "Block style"
+msgid "Dash"
+msgstr ""
+
+#: functions.php:97
+msgctxt "Block style"
+msgid "Dashed"
+msgstr ""
+
+#: functions.php:100
+msgctxt "Block style"
+msgid "Boxed"
+msgstr ""
+
+#: functions.php:127
 msgctxt "Block pattern category"
-msgid "Meridian: Hero & Bio"
+msgid "Meridian: Sections"
 msgstr ""
 
-#: functions.php:46
-msgid "Profile introductions and hero sections."
+#: functions.php:128
+msgid "Hero, services, outcomes, talks, posts and call-to-action sections."
 msgstr ""
 
-#: functions.php:53
+#: functions.php:135
 msgctxt "Block pattern category"
-msgid "Meridian: Content"
+msgid "Meridian: Pages"
 msgstr ""
 
-#: functions.php:54
-msgid "Sections for experience, expertise, talks, publications and more."
+#: functions.php:136
+msgid "Complete pages: home, work, speaking and now."
 msgstr ""
 
-#: patterns/call-to-action.php
+#: functions.php:143
+msgctxt "Block pattern category"
+msgid "Meridian: Sidebar"
+msgstr ""
+
+#: functions.php:144
+msgid "Small blocks for the sidebar, such as an availability card."
+msgstr ""
+
+#: patterns/experience-timeline.php:3
 msgctxt "Pattern title"
-msgid "Work With Me Call to Action"
+msgid "Experience timeline"
 msgstr ""
 
-#: patterns/call-to-action.php
+#: patterns/experience-timeline.php:7
 msgctxt "Pattern description"
-msgid "Centered call-to-action panel inviting visitors to book a call or view your work."
-msgstr ""
-
-#: patterns/call-to-action.php:15
-msgid "Ready to Perform at Your Peak?"
-msgstr ""
-
-#: patterns/call-to-action.php:19
-msgid "Available for executive coaching, keynote speaking and consulting engagements. Let’s talk about what you want to achieve."
-msgstr ""
-
-#: patterns/call-to-action.php:24
-#: patterns/hidden-footer.php:50
-msgid "Book a Discovery Call"
-msgstr ""
-
-#: patterns/call-to-action.php:28
-msgid "View My Work"
-msgstr ""
-
-#: patterns/experience-timeline.php
-msgctxt "Pattern title"
-msgid "Experience Timeline"
-msgstr ""
-
-#: patterns/experience-timeline.php
-msgctxt "Pattern description"
-msgid "Vertical timeline of roles with dates, organization and a short summary."
+msgid "A vertical timeline of roles, each with dates, organisation and a short summary."
 msgstr ""
 
 #: patterns/experience-timeline.php:14
@@ -136,183 +166,135 @@ msgstr ""
 msgid "Highlight key projects, clients or milestones from this part of your career."
 msgstr ""
 
+#: patterns/experience-timeline.php:33
+msgctxt "Block name"
+msgid "Experience"
+msgstr ""
+
 #: patterns/experience-timeline.php:36
 msgid "Experience"
 msgstr ""
 
-#: patterns/expertise-grid.php
+#: patterns/experience-timeline.php:40
+msgid "Where I have done the work"
+msgstr ""
+
+#: patterns/hero.php:3
 msgctxt "Pattern title"
-msgid "Expertise Grid"
+msgid "Hero"
 msgstr ""
 
-#: patterns/expertise-grid.php
+#: patterns/hero.php:7
 msgctxt "Pattern description"
-msgid "Section heading followed by three cards describing areas of expertise."
+msgid "A tagline pill, a large headline with an italic accent word, a short introduction and two buttons."
 msgstr ""
 
-#: patterns/expertise-grid.php:14
-msgid "Executive Leadership"
+#: patterns/hero.php:13
+msgctxt "Block name"
+msgid "Hero"
 msgstr ""
 
-#: patterns/expertise-grid.php:15
-msgid "Strategic planning, organizational design and cross-functional team leadership for growing companies."
+#: patterns/hero.php:15
+msgid "A practice, not an agency."
 msgstr ""
 
-#: patterns/expertise-grid.php:18
-msgid "Resilience Coaching"
+#: patterns/hero.php:19
+msgid "I help growing businesses do their <em>best</em> work — without the chaos."
 msgstr ""
 
-#: patterns/expertise-grid.php:19
-msgid "Building clarity, emotional intelligence and sustainable habits that prevent burnout."
+#: patterns/hero.php:23
+msgid "Hi, I’m Your Name. For more than a decade I have been doing one thing well: helping teams plan, build and run the things their business depends on. Most of my clients did not start with a brief. They started with a problem."
 msgstr ""
 
-#: patterns/expertise-grid.php:22
-msgid "Product & Delivery"
+#: patterns/hero.php:27
+msgid "I work as a <strong>small, focused practice</strong>: a few clients, long relationships and an honest second opinion when you need one."
 msgstr ""
 
-#: patterns/expertise-grid.php:23
-msgid "End-to-end product development, agile delivery and client account management."
+#: patterns/hero.php:33
+#: patterns/hidden-sidebar.php:33
+#: patterns/next-step.php:31
+msgid "Book a discovery call"
 msgstr ""
 
-#: patterns/expertise-grid.php:30
-msgid "Areas of Expertise"
+#: patterns/hero.php:37
+msgid "See recent work"
 msgstr ""
 
-#: patterns/hero-bio.php
-msgctxt "Pattern title"
-msgid "Hero Bio"
+#: patterns/hero.php:42
+msgid "30-minute call · No pitch deck · Bring your problem, not a brief."
 msgstr ""
 
-#: patterns/hero-bio.php
-msgctxt "Pattern description"
-msgid "Profile introduction with photo, name, headline, short bio and call-to-action buttons."
-msgstr ""
-
-#: patterns/hero-bio.php:17
-msgid "Profile photo"
-msgstr ""
-
-#: patterns/hero-bio.php:23
-msgid "Your Name"
-msgstr ""
-
-#: patterns/hero-bio.php:27
-msgid "Leadership Coach & Executive Consultant"
-msgstr ""
-
-#: patterns/hero-bio.php:31
-msgid "Write two or three sentences about who you help, how you help them, and what makes your approach different. Keep it clear and personal."
-msgstr ""
-
-#: patterns/hero-bio.php:36
-#: patterns/hidden-footer.php:41
-msgid "Work With Me"
-msgstr ""
-
-#: patterns/hero-bio.php:40
-msgid "Read My Story"
-msgstr ""
-
-#: patterns/hidden-404.php
+#: patterns/hidden-404.php:3
 msgctxt "Pattern title"
 msgid "404 content"
 msgstr ""
 
+#: patterns/hidden-404.php:13
+msgid "Error 404"
+msgstr ""
+
 #: patterns/hidden-404.php:17
-msgid "Page not found"
+msgid "This page has <em>wandered</em> off."
 msgstr ""
 
 #: patterns/hidden-404.php:21
-msgid "The page you are looking for may have been moved or deleted. Try searching instead."
+msgid "The page you are looking for may have been moved or deleted. Try a search, or head back to the home page."
 msgstr ""
 
-#: patterns/hidden-404.php:24
-#: patterns/hidden-no-results.php:20
-#: patterns/hidden-search-form.php:11
-msgctxt "search form label"
-msgid "Search"
+#: patterns/hidden-archive-header.php:3
+msgctxt "Pattern title"
+msgid "Archive header"
 msgstr ""
 
-#: patterns/hidden-404.php:24
-msgid "Search the site…"
+#: patterns/hidden-archive-header.php:13
+msgid "Archive"
 msgstr ""
 
-#: patterns/hidden-404.php:24
-#: patterns/hidden-no-results.php:20
-#: patterns/hidden-search-form.php:11
-msgctxt "search button text"
-msgid "Search"
-msgstr ""
-
-#: patterns/hidden-comments.php
+#: patterns/hidden-comments.php:3
 msgctxt "Pattern title"
 msgid "Comments"
 msgstr ""
 
-#: patterns/hidden-footer.php
+#: patterns/hidden-footer.php:3
 msgctxt "Pattern title"
 msgid "Footer"
 msgstr ""
 
-#: patterns/hidden-footer.php:33
-msgid "Navigation"
-msgstr ""
-
-#: patterns/hidden-footer.php:45
-msgid "Available for coaching, keynotes and consulting engagements."
-msgstr ""
-
 #. translators: %s: link to WordPress.org
-#: patterns/hidden-footer.php:68
+#: patterns/hidden-footer.php:26
 #, php-format
 msgid "Proudly powered by %s"
 msgstr ""
 
-#: patterns/hidden-footer.php:69
+#: patterns/hidden-footer.php:27
 msgid "https://wordpress.org"
 msgstr ""
 
-#: patterns/hidden-no-results.php
+#: patterns/hidden-no-results.php:3
 msgctxt "Pattern title"
 msgid "No results"
 msgstr ""
 
 #: patterns/hidden-no-results.php:13
-msgid "Nothing found"
+msgid "Nothing here yet"
 msgstr ""
 
 #: patterns/hidden-no-results.php:17
 msgid "Sorry, nothing matched. Try a different search."
 msgstr ""
 
-#: patterns/hidden-no-results.php:20
-#: patterns/hidden-search-form.php:11
-msgid "Search posts…"
-msgstr ""
-
-#: patterns/hidden-post-grid.php
-msgctxt "Pattern title"
-msgid "Post cards"
-msgstr ""
-
-#: patterns/hidden-post-grid.php:24
-#: patterns/hidden-post-list.php:25
-#: patterns/publications-list.php:52
-msgid "Read more"
-msgstr ""
-
-#: patterns/hidden-post-list.php
+#: patterns/hidden-post-list.php:3
 msgctxt "Pattern title"
 msgid "Post list"
 msgstr ""
 
-#: patterns/hidden-post-meta.php
+#: patterns/hidden-post-meta.php:3
 msgctxt "Pattern title"
-msgid "Post meta and navigation"
+msgid "Post tags and navigation"
 msgstr ""
 
 #: patterns/hidden-post-meta.php:12
-msgid "Tags: "
+msgid "Tagged: "
 msgstr ""
 
 #: patterns/hidden-post-meta.php:15
@@ -323,32 +305,443 @@ msgstr ""
 msgid "Next"
 msgstr ""
 
-#: patterns/hidden-search-form.php
+#: patterns/hidden-reader-list.php:3
+msgctxt "Pattern title"
+msgid "Reader post list"
+msgstr ""
+
+#: patterns/hidden-reader-list.php:13
+#: patterns/hidden-writing-header.php:13
+#: patterns/recent-posts.php:16
+#: patterns/toolkit-tags.php:17
+msgid "Writing"
+msgstr ""
+
+#: patterns/hidden-search-form.php:3
 msgctxt "Pattern title"
 msgid "Search form"
 msgstr ""
 
-#: patterns/hidden-sidebar.php
+#: patterns/hidden-search-form.php:11
+msgctxt "search form label"
+msgid "Search"
+msgstr ""
+
+#: patterns/hidden-search-form.php:11
+msgid "Search posts…"
+msgstr ""
+
+#: patterns/hidden-search-form.php:11
+msgctxt "search button text"
+msgid "Search"
+msgstr ""
+
+#: patterns/hidden-search-header.php:3
+msgctxt "Pattern title"
+msgid "Search results header"
+msgstr ""
+
+#: patterns/hidden-search-header.php:13
+msgid "Search"
+msgstr ""
+
+#: patterns/hidden-sidebar.php:3
 msgctxt "Pattern title"
 msgid "Sidebar"
 msgstr ""
 
-#: patterns/hidden-sidebar.php:25
-msgid "Introduce yourself in a few sentences: who you are, who you help and how. Edit this text in the Site Editor under Patterns › Template Parts › Sidebar."
+#: patterns/hidden-sidebar.php:18
+msgid "Switch colour mode"
 msgstr ""
 
-#: patterns/hidden-sidebar.php:30
-msgid "Connect"
+#: patterns/hidden-sidebar.php:59
+msgid "Your city, Country"
 msgstr ""
 
-#: patterns/publications-list.php
+#: patterns/hidden-single.php:3
 msgctxt "Pattern title"
-msgid "Publications List"
+msgid "Single post content"
 msgstr ""
 
-#: patterns/publications-list.php
+#: patterns/hidden-writing-header.php:3
+msgctxt "Pattern title"
+msgid "Writing page header"
+msgstr ""
+
+#: patterns/hidden-writing-header.php:17
+msgid "Notes from years of doing the work."
+msgstr ""
+
+#: patterns/hidden-writing-header.php:21
+msgid "Practical posts on the craft, the business side and the occasional reflection on community and life."
+msgstr ""
+
+#: patterns/highlights-list.php:3
+msgctxt "Pattern title"
+msgid "Community highlights"
+msgstr ""
+
+#: patterns/highlights-list.php:7
 msgctxt "Pattern description"
-msgid "Stacked list of books or articles with a type label, title, summary and link button."
+msgid "A short paragraph followed by a dashed list of highlights, such as community roles."
+msgstr ""
+
+#: patterns/highlights-list.php:13
+msgctxt "Block name"
+msgid "Community"
+msgstr ""
+
+#: patterns/highlights-list.php:16
+msgid "Community"
+msgstr ""
+
+#: patterns/highlights-list.php:20
+msgid "Giving back, in the open"
+msgstr ""
+
+#: patterns/highlights-list.php:25
+msgid "I have been part of my local community for years — as a speaker, organiser and volunteer. Most recently as a speaker at <strong>Event Name</strong>, and part of the organising team for <strong>Another Event</strong>."
+msgstr ""
+
+#: patterns/highlights-list.php:30
+msgid "Speaker — Event Name"
+msgstr ""
+
+#: patterns/highlights-list.php:34
+msgid "Organising team — Another Event"
+msgstr ""
+
+#: patterns/highlights-list.php:38
+msgid "Volunteer and mentor — local meetups"
+msgstr ""
+
+#: patterns/newsletter-card.php:3
+msgctxt "Pattern title"
+msgid "Newsletter card"
+msgstr ""
+
+#: patterns/newsletter-card.php:7
+msgctxt "Pattern description"
+msgid "A sign-up card. The theme does not send email: replace the button with the form block from your newsletter plugin, and the card styles its email field and button to match."
+msgstr ""
+
+#: patterns/newsletter-card.php:13
+msgctxt "Block name"
+msgid "Newsletter"
+msgstr ""
+
+#: patterns/newsletter-card.php:15
+msgid "Get notified when I publish"
+msgstr ""
+
+#: patterns/newsletter-card.php:19
+msgid "Occasional notes on the work and the long game of running a practice. No spam — unsubscribe any time."
+msgstr ""
+
+#: patterns/newsletter-card.php:24
+msgid "Subscribe"
+msgstr ""
+
+#: patterns/next-step.php:3
+msgctxt "Pattern title"
+msgid "Next step"
+msgstr ""
+
+#: patterns/next-step.php:7
+msgctxt "Pattern description"
+msgid "A closing call to action with a short paragraph, a button and a contact line."
+msgstr ""
+
+#: patterns/next-step.php:13
+msgctxt "Block name"
+msgid "Next step"
+msgstr ""
+
+#: patterns/next-step.php:16
+msgid "Next step"
+msgstr ""
+
+#: patterns/next-step.php:20
+msgid "Let’s see if we’re a fit."
+msgstr ""
+
+#: patterns/next-step.php:25
+msgid "If you would like a calm, capable partner in your corner, book a short call. Worst case, you walk away with a clearer view of your own situation."
+msgstr ""
+
+#: patterns/next-step.php:36
+msgid "Or write directly: <a href=\"mailto:hello@example.com\">hello@example.com</a>"
+msgstr ""
+
+#: patterns/now-list.php:3
+msgctxt "Pattern title"
+msgid "Now: what I'm working on"
+msgstr ""
+
+#: patterns/now-list.php:7
+msgctxt "Pattern description"
+msgid "The few things you are focused on right now, each with a short note."
+msgstr ""
+
+#: patterns/now-list.php:14
+msgid "Organising a community event"
+msgstr ""
+
+#: patterns/now-list.php:15
+msgid "Logistics, speaker outreach and a hundred small calls. The closer it gets, the more it fills the calendar."
+msgstr ""
+
+#: patterns/now-list.php:18
+msgid "A long-running client project"
+msgstr ""
+
+#: patterns/now-list.php:19
+msgid "Twelve months in. Quarterly reviews, steady improvements and the kind of slow, careful work that compounds."
+msgstr ""
+
+#: patterns/now-list.php:22
+msgid "Writing more in public"
+msgstr ""
+
+#: patterns/now-list.php:23
+msgid "One practical post a month, drawn from real questions clients ask."
+msgstr ""
+
+#: patterns/now-list.php:27
+msgctxt "Block name"
+msgid "Now"
+msgstr ""
+
+#: patterns/now-list.php:30
+msgid "Working on"
+msgstr ""
+
+#: patterns/now-list.php:34
+msgid "The three things on my plate"
+msgstr ""
+
+#: patterns/outcomes-list.php:3
+msgctxt "Pattern title"
+msgid "Outcomes list"
+msgstr ""
+
+#: patterns/outcomes-list.php:7
+msgctxt "Pattern description"
+msgid "Case-study rows: a big result on the left, then the title, the context and tags."
+msgstr ""
+
+#: patterns/outcomes-list.php:14
+msgid "4.8s → 1.2s"
+msgstr ""
+
+#: patterns/outcomes-list.php:15
+msgid "Page load time"
+msgstr ""
+
+#: patterns/outcomes-list.php:16
+msgid "Made a slow online store fast again"
+msgstr ""
+
+#: patterns/outcomes-list.php:17
+msgid "Retail brand · 12k visitors a month · audit, refactor and an image pipeline"
+msgstr ""
+
+#: patterns/outcomes-list.php:18
+msgid "Performance"
+msgstr ""
+
+#: patterns/outcomes-list.php:19
+msgid "3 weeks"
+msgstr ""
+
+#: patterns/outcomes-list.php:22
+msgid "92%"
+msgstr ""
+
+#: patterns/outcomes-list.php:23
+msgid "Fewer urgent issues"
+msgstr ""
+
+#: patterns/outcomes-list.php:24
+msgid "Stabilised a ten-year-old system after years of drift"
+msgstr ""
+
+#: patterns/outcomes-list.php:25
+msgid "Service business · full audit · consolidation · monthly retainer ongoing"
+msgstr ""
+
+#: patterns/outcomes-list.php:26
+msgid "Maintenance"
+msgstr ""
+
+#: patterns/outcomes-list.php:27
+msgid "Retainer (12+ months)"
+msgstr ""
+
+#: patterns/outcomes-list.php:30
+msgid "Zero"
+msgstr ""
+
+#: patterns/outcomes-list.php:31
+msgid "Downtime during the move"
+msgstr ""
+
+#: patterns/outcomes-list.php:32
+msgid "Moved a busy site to a new home without a maintenance window"
+msgstr ""
+
+#: patterns/outcomes-list.php:33
+msgid "Education sector · 200k+ monthly visits · staging, rehearsal and a careful switch-over"
+msgstr ""
+
+#: patterns/outcomes-list.php:34
+msgid "Infrastructure"
+msgstr ""
+
+#: patterns/outcomes-list.php:35
+msgid "1 week"
+msgstr ""
+
+#: patterns/outcomes-list.php:39
+msgctxt "Block name"
+msgid "Outcomes"
+msgstr ""
+
+#: patterns/page-home.php:3
+msgctxt "Pattern title"
+msgid "Home page"
+msgstr ""
+
+#: patterns/page-home.php:7
+msgctxt "Pattern description"
+msgid "A complete personal home page: introduction, services, toolkit, community, a testimonial, recent posts, a call to action and a newsletter card."
+msgstr ""
+
+#: patterns/page-intro.php:3
+msgctxt "Pattern title"
+msgid "Page intro"
+msgstr ""
+
+#: patterns/page-intro.php:7
+msgctxt "Pattern description"
+msgid "An eyebrow label, a large title and an introduction for the top of a page."
+msgstr ""
+
+#: patterns/page-intro.php:13
+msgctxt "Block name"
+msgid "Page intro"
+msgstr ""
+
+#: patterns/page-intro.php:15
+msgid "About"
+msgstr ""
+
+#: patterns/page-intro.php:19
+msgid "A short, <em>confident</em> page title."
+msgstr ""
+
+#: patterns/page-intro.php:23
+msgid "One or two sentences that tell visitors what this page is about and why it matters to them."
+msgstr ""
+
+#: patterns/page-now.php:3
+msgctxt "Pattern title"
+msgid "Now page"
+msgstr ""
+
+#: patterns/page-now.php:7
+msgctxt "Pattern description"
+msgid "A dated snapshot of what you are focused on this month."
+msgstr ""
+
+#: patterns/page-now.php:18
+msgid "Now"
+msgstr ""
+
+#: patterns/page-now.php:22
+msgid "What I’m doing <em>this</em> month."
+msgstr ""
+
+#: patterns/page-now.php:26
+msgid "Last updated: Month Year"
+msgstr ""
+
+#: patterns/page-now.php:30
+msgid "This is a now page — an honest snapshot of what I am focused on right now. Not a long-running bio. It changes every month or so."
+msgstr ""
+
+#: patterns/page-speaking.php:3
+msgctxt "Pattern title"
+msgid "Speaking page"
+msgstr ""
+
+#: patterns/page-speaking.php:7
+msgctxt "Pattern description"
+msgid "Upcoming and past talks, the topics you speak on and an invitation for event organisers."
+msgstr ""
+
+#: patterns/page-speaking.php:18
+msgid "Speaking"
+msgstr ""
+
+#: patterns/page-speaking.php:22
+msgid "On stages and in rooms, <em>mostly</em> about the craft."
+msgstr ""
+
+#: patterns/page-speaking.php:26
+msgid "I speak, organise and volunteer at events. The community shaped my work and I try to pay that back. If you are organising an event, I am happy to chat."
+msgstr ""
+
+#: patterns/page-speaking.php:37
+msgid "Upcoming"
+msgstr ""
+
+#: patterns/page-speaking.php:41
+msgid "Where you can catch me next"
+msgstr ""
+
+#: patterns/page-speaking.php:45
+msgid "Nothing publicly confirmed at the moment. Check back soon."
+msgstr ""
+
+#: patterns/page-speaking.php:56
+msgid "Past"
+msgstr ""
+
+#: patterns/page-speaking.php:60
+msgid "Recent talks and roles"
+msgstr ""
+
+#: patterns/page-work.php:3
+msgctxt "Pattern title"
+msgid "Work page"
+msgstr ""
+
+#: patterns/page-work.php:7
+msgctxt "Pattern description"
+msgid "Case-study rows that lead with results, followed by a call to action."
+msgstr ""
+
+#: patterns/page-work.php:18
+msgid "Work"
+msgstr ""
+
+#: patterns/page-work.php:22
+msgid "Outcomes, not a <em>portfolio</em>."
+msgstr ""
+
+#: patterns/page-work.php:26
+msgid "A few representative examples of recent work, anonymised to respect client trust. The numbers are real; the names are not."
+msgstr ""
+
+#: patterns/publications-list.php:3
+msgctxt "Pattern title"
+msgid "Publications list"
+msgstr ""
+
+#: patterns/publications-list.php:7
+msgctxt "Pattern description"
+msgid "Books, articles or press mentions as rows with a type badge, title, summary and link."
 msgstr ""
 
 #: patterns/publications-list.php:14
@@ -375,66 +768,556 @@ msgstr ""
 msgid "Where it was published and the main idea it explores."
 msgstr ""
 
-#: patterns/publications-list.php:28
+#: patterns/publications-list.php:24
+msgid "Podcast"
+msgstr ""
+
+#: patterns/publications-list.php:25
+msgid "Name of the Show — Episode Title"
+msgstr ""
+
+#: patterns/publications-list.php:26
+msgid "What you talked about, in a sentence."
+msgstr ""
+
+#: patterns/publications-list.php:30
+msgctxt "Block name"
 msgid "Publications"
 msgstr ""
 
-#: patterns/talks-grid.php
+#: patterns/publications-list.php:33
+msgid "Publications"
+msgstr ""
+
+#: patterns/publications-list.php:37
+msgid "Elsewhere in print and on air"
+msgstr ""
+
+#: patterns/recent-posts.php:3
 msgctxt "Pattern title"
-msgid "Talks & Speaking"
+msgid "Recent posts"
 msgstr ""
 
-#: patterns/talks-grid.php
+#: patterns/recent-posts.php:7
 msgctxt "Pattern description"
-msgid "Two-column grid of talk cards, each with a video embed placeholder, title and summary."
+msgid "The three latest posts as a clean list with date and category, and a link to all posts."
 msgstr ""
 
-#: patterns/talks-grid.php:14
-msgid "Scaling a Startup Without Burning Out"
+#: patterns/recent-posts.php:13
+msgctxt "Block name"
+msgid "Recent posts"
 msgstr ""
 
-#: patterns/talks-grid.php:15
-msgid "Event name — a short description of the talk and who it was for."
+#: patterns/recent-posts.php:21
+msgid "Recent posts"
 msgstr ""
 
-#: patterns/talks-grid.php:18
-msgid "From Corporate Leader to Coach"
+#: patterns/recent-posts.php:25
+msgid "All posts →"
 msgstr ""
 
-#: patterns/talks-grid.php:19
-msgid "Podcast or interview name — what you discussed and the key takeaway."
-msgstr ""
-
-#: patterns/talks-grid.php:26
-msgid "Talks & Speaking"
-msgstr ""
-
-#: patterns/volunteering.php
+#: patterns/services-list.php:3
 msgctxt "Pattern title"
-msgid "Volunteering & Causes"
+msgid "Services list"
 msgstr ""
 
-#: patterns/volunteering.php
+#: patterns/services-list.php:7
 msgctxt "Pattern description"
-msgid "Highlight card for a volunteering role with its cause, organization and impact."
+msgid "A list of services, each with a short description and an engagement badge."
 msgstr ""
 
-#: patterns/volunteering.php:16
-msgid "Volunteering"
+#: patterns/services-list.php:14
+msgid "Strategy & Planning"
 msgstr ""
 
-#: patterns/volunteering.php:27
-msgid "Entrepreneurship Mentor"
+#: patterns/services-list.php:15
+msgid "Project · Retainer"
 msgstr ""
 
-#: patterns/volunteering.php:31
-msgid "Education & Economic Empowerment"
+#: patterns/services-list.php:16
+msgid "Turn a fuzzy goal into a plan your team can act on: priorities, milestones and the trade-offs you are making."
 msgstr ""
 
-#: patterns/volunteering.php:36
-msgid "Organization or program name"
+#: patterns/services-list.php:19
+msgid "Hands-on Delivery"
 msgstr ""
 
-#: patterns/volunteering.php:40
-msgid "Describe what you did, who you supported and the difference it made. Numbers help: people mentored, hours given, results achieved."
+#: patterns/services-list.php:20
+msgid "Project"
+msgstr ""
+
+#: patterns/services-list.php:21
+msgid "The build itself, done carefully and documented, with small improvements that quietly add up."
+msgstr ""
+
+#: patterns/services-list.php:24
+msgid "Ongoing Support"
+msgstr ""
+
+#: patterns/services-list.php:25
+msgid "Monthly retainer"
+msgstr ""
+
+#: patterns/services-list.php:26
+msgid "Regular check-ins, updates and dependable help when something breaks. The boring work that keeps things running."
+msgstr ""
+
+#: patterns/services-list.php:29
+msgid "Advice & Second Opinions"
+msgstr ""
+
+#: patterns/services-list.php:30
+msgid "Hourly · Fixed scope"
+msgstr ""
+
+#: patterns/services-list.php:31
+msgid "Audits, decisions and reviews. When you need someone with experience to look at the plan before you commit."
+msgstr ""
+
+#: patterns/services-list.php:35
+msgctxt "Block name"
+msgid "Services"
+msgstr ""
+
+#: patterns/services-list.php:38
+msgid "Services"
+msgstr ""
+
+#: patterns/services-list.php:42
+msgid "How we can work together"
+msgstr ""
+
+#: patterns/status-card.php:3
+msgctxt "Pattern title"
+msgid "Availability card"
+msgstr ""
+
+#: patterns/status-card.php:7
+msgctxt "Pattern description"
+msgid "A small card that tells visitors whether you are taking new work. Made for the sidebar."
+msgstr ""
+
+#: patterns/status-card.php:15
+msgid "Limited capacity"
+msgstr ""
+
+#: patterns/status-card.php:19
+msgid "2 client slots open"
+msgstr ""
+
+#: patterns/status-card.php:23
+msgid "Next start: next quarter"
+msgstr ""
+
+#: patterns/status-card.php:31
+msgid "Heads-down on a big project this month."
+msgstr ""
+
+#: patterns/talks-list.php:3
+msgctxt "Pattern title"
+msgid "Talks list"
+msgstr ""
+
+#: patterns/talks-list.php:7
+msgctxt "Pattern description"
+msgid "Past or upcoming talks: date, event, place, your role and a short summary."
+msgstr ""
+
+#: patterns/talks-list.php:14
+msgid "Aug 2025"
+msgstr ""
+
+#: patterns/talks-list.php:15
+msgid "Conference Name 2025"
+msgstr ""
+
+#: patterns/talks-list.php:16
+msgid "Speaker"
+msgstr ""
+
+#: patterns/talks-list.php:17
+#: patterns/talks-list.php:24
+msgid "City, Country"
+msgstr ""
+
+#: patterns/talks-list.php:18
+msgid "A talk on what years of client work taught me about keeping things simple."
+msgstr ""
+
+#: patterns/talks-list.php:21
+msgid "Feb 2025"
+msgstr ""
+
+#: patterns/talks-list.php:22
+msgid "Regional Summit 2025"
+msgstr ""
+
+#: patterns/talks-list.php:23
+msgid "Organiser"
+msgstr ""
+
+#: patterns/talks-list.php:25
+msgid "Part of the organising team: speakers, volunteers and a hundred small calls."
+msgstr ""
+
+#: patterns/talks-list.php:28
+msgid "Ongoing"
+msgstr ""
+
+#: patterns/talks-list.php:29
+msgid "Local Meetup"
+msgstr ""
+
+#: patterns/talks-list.php:30
+msgid "Speaker · Organiser"
+msgstr ""
+
+#: patterns/talks-list.php:31
+msgid "Your city"
+msgstr ""
+
+#: patterns/talks-list.php:32
+msgid "Regular speaker and co-organiser of the local meetup."
+msgstr ""
+
+#: patterns/talks-list.php:36
+msgctxt "Block name"
+msgid "Talks"
+msgstr ""
+
+#: patterns/testimonial.php:3
+msgctxt "Pattern title"
+msgid "Testimonial"
+msgstr ""
+
+#: patterns/testimonial.php:7
+msgctxt "Pattern description"
+msgid "A single client quote in italic serif type with an accent rule."
+msgstr ""
+
+#: patterns/testimonial.php:13
+msgctxt "Block name"
+msgid "Testimonial"
+msgstr ""
+
+#: patterns/testimonial.php:15
+msgid "“The kind of person who answers an email three years after a project, and still remembers why we made the decision we did.”"
+msgstr ""
+
+#: patterns/testimonial.php:16
+msgid "— Long-term client · City, Country"
+msgstr ""
+
+#: patterns/toolkit-tags.php:3
+msgctxt "Pattern title"
+msgid "Toolkit tags"
+msgstr ""
+
+#: patterns/toolkit-tags.php:7
+msgctxt "Pattern description"
+msgid "A heading and a wrap of pill-shaped tags for skills, tools or topics."
+msgstr ""
+
+#: patterns/toolkit-tags.php:13
+msgid "Strategy"
+msgstr ""
+
+#: patterns/toolkit-tags.php:14
+msgid "Planning"
+msgstr ""
+
+#: patterns/toolkit-tags.php:15
+msgid "Operations"
+msgstr ""
+
+#: patterns/toolkit-tags.php:16
+msgid "Product"
+msgstr ""
+
+#: patterns/toolkit-tags.php:18
+msgid "Facilitation"
+msgstr ""
+
+#: patterns/toolkit-tags.php:19
+msgid "Mentoring"
+msgstr ""
+
+#: patterns/toolkit-tags.php:20
+msgid "Public speaking"
+msgstr ""
+
+#: patterns/toolkit-tags.php:21
+msgid "Research"
+msgstr ""
+
+#: patterns/toolkit-tags.php:24
+msgctxt "Block name"
+msgid "Toolkit"
+msgstr ""
+
+#: patterns/toolkit-tags.php:27
+msgid "Toolkit"
+msgstr ""
+
+#: patterns/toolkit-tags.php:31
+msgid "The dependable parts of the work"
+msgstr ""
+
+#: patterns/topics-tags.php:3
+msgctxt "Pattern title"
+msgid "Speaking topics"
+msgstr ""
+
+#: patterns/topics-tags.php:7
+msgctxt "Pattern description"
+msgid "An eyebrow label and the topics you are happy to speak about, as pills."
+msgstr ""
+
+#: patterns/topics-tags.php:13
+msgid "Doing the basics well"
+msgstr ""
+
+#: patterns/topics-tags.php:14
+msgid "Running a small practice"
+msgstr ""
+
+#: patterns/topics-tags.php:15
+msgid "Planning that survives reality"
+msgstr ""
+
+#: patterns/topics-tags.php:16
+msgid "Why community matters"
+msgstr ""
+
+#: patterns/topics-tags.php:17
+msgid "Mentoring and growth"
+msgstr ""
+
+#: patterns/topics-tags.php:20
+msgctxt "Block name"
+msgid "Topics"
+msgstr ""
+
+#: patterns/topics-tags.php:22
+msgid "Topics I’m happy to speak on"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Background"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ink"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Body text"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Muted"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Rule"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent soft"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent tint"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Success"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Fraunces"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Monospace"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "X-Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Base"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "X-Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "2X-Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "3X-Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "4X-Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "1"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "3"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "4"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "5"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "6"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "8"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "10"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "12"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "16"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "20"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "24"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Sidebar (site header)"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Post list (reader pane)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page without title"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Wide page"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single post without post list"
 msgstr ""

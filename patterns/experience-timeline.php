@@ -1,10 +1,10 @@
 <?php
 /**
- * Title: Experience Timeline
+ * Title: Experience timeline
  * Slug: meridian/experience-timeline
- * Categories: meridian-content
+ * Categories: meridian-sections
  * Keywords: experience, career, timeline, resume, cv
- * Description: Vertical timeline of roles with dates, organization and a short summary.
+ * Description: A vertical timeline of roles, each with dates, organisation and a short summary.
  *
  * @package Meridian
  */
@@ -30,39 +30,39 @@ $meridian_roles = array(
 	),
 );
 ?>
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|8","padding":{"top":"var:preset|spacing|12","bottom":"var:preset|spacing|12"}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--12);padding-bottom:var(--wp--preset--spacing--12)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|4"}},"layout":{"type":"flex","orientation":"vertical"}} -->
-<div class="wp-block-group"><!-- wp:heading -->
-<h2 class="wp-block-heading"><?php esc_html_e( 'Experience', 'meridian' ); ?></h2>
-<!-- /wp:heading -->
+<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Experience', 'Block name', 'meridian' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|8"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|2"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:paragraph {"className":"is-style-meridian-eyebrow"} -->
+<p class="is-style-meridian-eyebrow"><?php esc_html_e( 'Experience', 'meridian' ); ?></p>
+<!-- /wp:paragraph -->
 
-<!-- wp:separator {"className":"meridian-accent-rule","backgroundColor":"primary"} -->
-<hr class="wp-block-separator has-text-color has-primary-color has-alpha-channel-opacity has-primary-background-color has-background meridian-accent-rule"/>
-<!-- /wp:separator --></div>
+<!-- wp:heading -->
+<h2 class="wp-block-heading"><?php esc_html_e( 'Where I have done the work', 'meridian' ); ?></h2>
+<!-- /wp:heading --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"meridian-timeline","style":{"spacing":{"blockGap":"var:preset|spacing|8"}},"layout":{"type":"flex","orientation":"vertical"}} -->
+<!-- wp:group {"className":"meridian-timeline","style":{"spacing":{"blockGap":"var:preset|spacing|8"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group meridian-timeline">
 <?php
 foreach ( $meridian_roles as $meridian_role ) :
 	?>
-<!-- wp:group {"className":"meridian-timeline__item","style":{"spacing":{"blockGap":"var:preset|spacing|2"}},"layout":{"type":"flex","orientation":"vertical"}} -->
-<div class="wp-block-group meridian-timeline__item"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|2"}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
-<div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"lg"} -->
-<h3 class="wp-block-heading has-lg-font-size"><?php echo esc_html( $meridian_role['role'] ); ?></h3>
+<!-- wp:group {"className":"meridian-timeline__item","style":{"spacing":{"blockGap":"var:preset|spacing|2"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group meridian-timeline__item"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|3"}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"md"} -->
+<h3 class="wp-block-heading has-md-font-size"><?php echo esc_html( $meridian_role['role'] ); ?></h3>
 <!-- /wp:heading -->
 
-<!-- wp:paragraph {"style":{"typography":{"fontWeight":"500"}},"textColor":"neutral-600","fontSize":"xs"} -->
-<p class="has-neutral-600-color has-text-color has-xs-font-size" style="font-weight:500"><?php echo esc_html( $meridian_role['dates'] ); ?></p>
+<!-- wp:paragraph {"className":"is-style-meridian-badge"} -->
+<p class="is-style-meridian-badge"><?php echo esc_html( $meridian_role['dates'] ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:paragraph {"style":{"typography":{"fontWeight":"600"}},"textColor":"primary","fontSize":"sm"} -->
-<p class="has-primary-color has-text-color has-sm-font-size" style="font-weight:600"><?php echo esc_html( $meridian_role['company'] ); ?></p>
+<!-- wp:paragraph {"style":{"typography":{"fontWeight":"500"}},"textColor":"accent","fontSize":"sm"} -->
+<p class="has-accent-color has-text-color has-sm-font-size" style="font-weight:500"><?php echo esc_html( $meridian_role['company'] ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:paragraph {"textColor":"neutral-700","fontSize":"sm"} -->
-<p class="has-neutral-700-color has-text-color has-sm-font-size"><?php echo esc_html( $meridian_role['summary'] ); ?></p>
+<!-- wp:paragraph {"fontSize":"sm"} -->
+<p class="has-sm-font-size"><?php echo esc_html( $meridian_role['summary'] ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 	<?php

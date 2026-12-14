@@ -1,10 +1,10 @@
 <?php
 /**
- * Title: Publications List
+ * Title: Publications list
  * Slug: meridian/publications-list
- * Categories: meridian-content
- * Keywords: books, articles, publications, writing
- * Description: Stacked list of books or articles with a type label, title, summary and link button.
+ * Categories: meridian-sections
+ * Keywords: books, articles, publications, writing, press
+ * Description: Books, articles or press mentions as rows with a type badge, title, summary and link.
  *
  * @package Meridian
  */
@@ -20,42 +20,41 @@ $meridian_publications = array(
 		'title'   => __( 'Title of Your Article', 'meridian' ),
 		'summary' => __( 'Where it was published and the main idea it explores.', 'meridian' ),
 	),
+	array(
+		'type'    => __( 'Podcast', 'meridian' ),
+		'title'   => __( 'Name of the Show — Episode Title', 'meridian' ),
+		'summary' => __( 'What you talked about, in a sentence.', 'meridian' ),
+	),
 );
 ?>
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|8","padding":{"top":"var:preset|spacing|12","bottom":"var:preset|spacing|12"}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--12);padding-bottom:var(--wp--preset--spacing--12)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|4"}},"layout":{"type":"flex","orientation":"vertical"}} -->
-<div class="wp-block-group"><!-- wp:heading -->
-<h2 class="wp-block-heading"><?php esc_html_e( 'Publications', 'meridian' ); ?></h2>
-<!-- /wp:heading -->
+<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Publications', 'Block name', 'meridian' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|8"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|2"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:paragraph {"className":"is-style-meridian-eyebrow"} -->
+<p class="is-style-meridian-eyebrow"><?php esc_html_e( 'Publications', 'meridian' ); ?></p>
+<!-- /wp:paragraph -->
 
-<!-- wp:separator {"className":"meridian-accent-rule","backgroundColor":"primary"} -->
-<hr class="wp-block-separator has-text-color has-primary-color has-alpha-channel-opacity has-primary-background-color has-background meridian-accent-rule"/>
-<!-- /wp:separator --></div>
+<!-- wp:heading -->
+<h2 class="wp-block-heading"><?php esc_html_e( 'Elsewhere in print and on air', 'meridian' ); ?></h2>
+<!-- /wp:heading --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|5"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
-<div class="wp-block-group">
+<!-- wp:group {"className":"is-style-meridian-rows","layout":{"type":"default"}} -->
+<div class="wp-block-group is-style-meridian-rows">
 <?php
 foreach ( $meridian_publications as $meridian_publication ) :
 	?>
-<!-- wp:group {"className":"meridian-accent-card","style":{"spacing":{"padding":{"top":"var:preset|spacing|5","bottom":"var:preset|spacing|5","left":"var:preset|spacing|6","right":"var:preset|spacing|6"},"blockGap":"var:preset|spacing|2"}},"backgroundColor":"white","layout":{"type":"flex","orientation":"vertical"}} -->
-<div class="wp-block-group meridian-accent-card has-white-background-color has-background" style="padding-top:var(--wp--preset--spacing--5);padding-right:var(--wp--preset--spacing--6);padding-bottom:var(--wp--preset--spacing--5);padding-left:var(--wp--preset--spacing--6)"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"600","textTransform":"uppercase","letterSpacing":"0.06em"}},"textColor":"neutral-600","fontSize":"xs"} -->
-<p class="has-neutral-600-color has-text-color has-xs-font-size" style="font-weight:600;letter-spacing:0.06em;text-transform:uppercase"><?php echo esc_html( $meridian_publication['type'] ); ?></p>
+<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|2"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:paragraph {"className":"is-style-meridian-badge"} -->
+<p class="is-style-meridian-badge"><?php echo esc_html( $meridian_publication['type'] ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3,"fontSize":"md"} -->
-<h3 class="wp-block-heading has-md-font-size"><?php echo esc_html( $meridian_publication['title'] ); ?></h3>
+<h3 class="wp-block-heading has-md-font-size"><a href="#"><?php echo esc_html( $meridian_publication['title'] ); ?></a></h3>
 <!-- /wp:heading -->
 
-<!-- wp:paragraph {"textColor":"neutral-600","fontSize":"sm"} -->
-<p class="has-neutral-600-color has-text-color has-sm-font-size"><?php echo esc_html( $meridian_publication['summary'] ); ?></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:buttons {"style":{"spacing":{"margin":{"top":"var:preset|spacing|2"}}}} -->
-<div class="wp-block-buttons" style="margin-top:var(--wp--preset--spacing--2)"><!-- wp:button {"className":"is-style-outline","fontSize":"xs"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-xs-font-size has-custom-font-size wp-element-button"><?php esc_html_e( 'Read more', 'meridian' ); ?></a></div>
-<!-- /wp:button --></div>
-<!-- /wp:buttons --></div>
+<!-- wp:paragraph {"textColor":"muted","fontSize":"sm"} -->
+<p class="has-muted-color has-text-color has-sm-font-size"><?php echo esc_html( $meridian_publication['summary'] ); ?></p>
+<!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 	<?php
 endforeach;

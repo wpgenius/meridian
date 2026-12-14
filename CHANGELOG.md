@@ -9,6 +9,21 @@ Versions correspond to tags in this repository and to releases on WordPress.org.
 
 ## [Unreleased]
 
+### Redesign (#24–#35)
+- New design system: warm paper palette, Fraunces + Inter (bundled), fluid type scale, 8px spacing scale (#24)
+- Sidebar-as-header layout: full-height sticky sidebar, scrolling content, footer at the end (#25)
+- Sidebar content: logo, name, tagline, availability card, call to action, icon menu, contact links and boxed social icons (#26)
+- Light and dark mode: follows the system setting, with a toggle that remembers the visitor's choice (#27)
+- Mobile: compact top bar with a menu button; details move below the content (#28)
+- Home page pattern and its sections: hero, services, toolkit, highlights, testimonial, recent posts, next step (#29)
+- Work, Speaking and Now page patterns with outcomes, talks, topics and now-list sections (#30)
+- Newsletter card pattern that styles plugin forms to match (#31)
+- Writing list: compact rows with date and category (#32)
+- Three-pane reader for posts with the current post highlighted, plus a two-pane "Single post without post list" template (#33)
+- Minimal footer (#34)
+- New screenshot, readme, translation template and Playground demo (#35)
+- Removed the old header part, No Sidebar and Full Width templates, DM Serif Display and the avatar placeholder
+
 ### WordPress.org readiness (#8)
 - Fonts are now bundled in `assets/fonts/` instead of loading from `fonts.gstatic.com`; the old DM Serif Display URLs returned 404
 - Patterns use file-header registration and translatable strings; demo content replaced with generic placeholders; hidden patterns hold template text
