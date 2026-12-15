@@ -71,6 +71,19 @@ Go to Appearance > Editor > Styles. Dark mode uses its own palette; it is in ass
 
 == Changelog ==
 
+= 1.2.1 - 2026-12-15 =
+
+* Fix: Show comments on pages
+* Fix: Reader list titles break the heading order
+* Fix: Muted text colour fails contrast on the sidebar
+* Fix: Mirror quotes, menu and post links in right-to-left languages
+* Fix: Give the sidebar menu an accessible name
+* Fix: Colour toggle announces a contradictory state
+* Fix: Colour toggle shows the moon icon in system dark mode
+* Maintenance: Tested up to WordPress 7.2
+* Credit the social icon shapes in readme.txt
+* FAQ: sidebar menu, social icons and stored data
+
 = 1.2.0 - 2026-12-15 =
 
 * Enhancement: Show icons for social links in the menu
