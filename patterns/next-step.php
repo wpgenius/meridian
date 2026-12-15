@@ -28,7 +28,7 @@
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|2"}},"layout":{"type":"flex","orientation":"vertical"}} -->
 <div class="wp-block-group"><!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button {"className":"meridian-icon-calendar"} -->
-<div class="wp-block-button meridian-icon-calendar"><a class="wp-block-button__link wp-element-button" href="#"><?php esc_html_e( 'Book a discovery call', 'meridian' ); ?></a></div>
+<div class="wp-block-button meridian-icon-calendar"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( 'mailto:hello@example.com?subject=' . rawurlencode( __( 'Discovery call', 'meridian' ) ) ); ?>"><?php esc_html_e( 'Book a discovery call', 'meridian' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
 

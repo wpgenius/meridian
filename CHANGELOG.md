@@ -9,6 +9,9 @@ Versions correspond to tags in this repository and to releases on WordPress.org.
 
 ## [Unreleased]
 
+### Pattern links
+- Pattern buttons and links no longer point to "#": the call and subscribe buttons open an email, "See recent work" goes to /work/, "All posts" goes to the posts page, and the demo publication titles are plain text
+
 ### WordPress.org submission audit
 - Pages show their comments and comment form when comments are open (all three page templates)
 - Accessibility: reader-pane post titles are no longer headings, the sidebar menu has an accessible name, the colour toggle keeps one name and uses aria-pressed for its state, and the muted text colour meets WCAG AA contrast on every background

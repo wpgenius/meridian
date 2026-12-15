@@ -9,6 +9,9 @@
  * @package Meridian
  */
 
+// Link to the posts page when one is set, otherwise to the home page where the posts are.
+$meridian_posts_page = (int) get_option( 'page_for_posts' );
+$meridian_posts_url  = $meridian_posts_page ? get_permalink( $meridian_posts_page ) : home_url( '/' );
 ?>
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Recent posts', 'Block name', 'meridian' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|6"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|2"}},"layout":{"type":"default"}} -->
@@ -22,7 +25,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"fontSize":"sm"} -->
-<p class="has-sm-font-size"><a href="#"><?php esc_html_e( 'All posts →', 'meridian' ); ?></a></p>
+<p class="has-sm-font-size"><a href="<?php echo esc_url( $meridian_posts_url ); ?>"><?php esc_html_e( 'All posts →', 'meridian' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
