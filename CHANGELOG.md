@@ -9,6 +9,13 @@ Versions correspond to tags in this repository and to releases on WordPress.org.
 
 ## [Unreleased]
 
+### Theme Unit Test fixes (#37–#41)
+- Classic content: aligned images float and centre, captions fit the column, shortcode galleries use their column count, preformatted text and embeds no longer widen the page (#37)
+- Previous/next post links wrap long words (#38)
+- Post lists: a long category list wraps instead of widening the page (#39)
+- Post lists: the date links to the post, so posts without a title can still be opened (#40)
+- Posts split with page breaks show page links below the content (#41)
+
 ### Redesign (#24–#35)
 - New design system: warm paper palette, Fraunces + Inter (bundled), fluid type scale, 8px spacing scale (#24)
 - Sidebar-as-header layout: full-height sticky sidebar, scrolling content, footer at the end (#25)

@@ -185,3 +185,40 @@ if ( ! function_exists( 'meridian_mark_current_post' ) ) :
 	}
 endif;
 add_filter( 'render_block_core/post-title', 'meridian_mark_current_post', 10, 3 );
+
+if ( ! function_exists( 'meridian_post_page_links' ) ) :
+	/**
+	 * Adds page links below a post split with page breaks.
+	 *
+	 * Block themes have no Page Links block, so a post split with the
+	 * Page Break block (<!--nextpage-->) would show page 1 only. The links
+	 * are added to the main post's content on single posts and pages.
+	 *
+	 * @param string   $block_content The rendered Post Content block.
+	 * @param array    $block         The parsed block (unused).
+	 * @param WP_Block $instance      The block instance.
+	 * @return string
+	 */
+	function meridian_post_page_links( $block_content, $block, $instance ) {
+		if ( ! is_singular() ) {
+			return $block_content;
+		}
+
+		if ( (int) ( $instance->context['postId'] ?? 0 ) !== get_queried_object_id() ) {
+			return $block_content;
+		}
+
+		$links = wp_link_pages(
+			array(
+				'before'      => '<nav class="meridian-page-links" aria-label="' . esc_attr__( 'Post pages', 'meridian' ) . '"><span class="meridian-page-links__label">' . esc_html__( 'Pages:', 'meridian' ) . '</span>',
+				'after'       => '</nav>',
+				'link_before' => '',
+				'link_after'  => '',
+				'echo'        => 0,
+			)
+		);
+
+		return $block_content . $links;
+	}
+endif;
+add_filter( 'render_block_core/post-content', 'meridian_post_page_links', 10, 3 );

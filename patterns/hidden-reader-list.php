@@ -17,7 +17,7 @@
 <div class="wp-block-query"><!-- wp:post-template -->
 <!-- wp:post-title {"level":3,"isLink":true,"style":{"typography":{"fontWeight":"500","lineHeight":"1.4","letterSpacing":"0"}},"fontSize":"sm","fontFamily":"inter"} /-->
 
-<!-- wp:post-date {"style":{"typography":{"textTransform":"none","letterSpacing":"0"},"spacing":{"margin":{"top":"0.15rem"}}}} /-->
+<!-- wp:post-date {"isLink":true,"style":{"typography":{"textTransform":"none","letterSpacing":"0"},"spacing":{"margin":{"top":"0.15rem"}}}} /-->
 <!-- /wp:post-template --></div>
 <!-- /wp:query --></div>
 <!-- /wp:group -->

@@ -14,7 +14,7 @@
 <div class="wp-block-group meridian-post-row"><!-- wp:post-title {"level":2,"isLink":true,"fontSize":"md"} /-->
 
 <!-- wp:group {"className":"meridian-post-row__meta","style":{"spacing":{"blockGap":"0.4em","padding":{"top":"0.25rem"}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
-<div class="wp-block-group meridian-post-row__meta" style="padding-top:0.25rem"><!-- wp:post-date {"format":"M j, Y"} /-->
+<div class="wp-block-group meridian-post-row__meta" style="padding-top:0.25rem"><!-- wp:post-date {"format":"M j, Y","isLink":true} /-->
 
 <!-- wp:paragraph {"className":"meridian-meta-sep","fontSize":"xs"} -->
 <p class="meridian-meta-sep has-xs-font-size">&middot;</p>
