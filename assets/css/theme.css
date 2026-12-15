@@ -1052,9 +1052,11 @@ p[class*="meridian-icon-"]::before {
  * service's icon, with no class needed. The class meridian-icon-NAME
  * (meridian-icon-x, meridian-icon-github and so on) adds the same icon to
  * any Navigation link, Button or Paragraph. Icon shapes come from the
- * WordPress Social Icons block.
+ * WordPress Social Icons block. Menu links with an icon are laid out as a
+ * row, so the icon also shows in the phone and tablet menu.
  */
-:where(.wp-block-navigation-item__content):is(
+.wp-block-navigation .wp-block-navigation-item[class*="meridian-icon-"] > .wp-block-navigation-item__content,
+.wp-block-navigation .wp-block-navigation-item__content:is(
 	[href*="//x.com"],
 	[href*="//www.x.com"],
 	[href*="//twitter.com"],
@@ -1094,7 +1096,7 @@ p[class*="meridian-icon-"]::before {
 	[href*="//profiles.wordpress.org"],
 	[href*="//www.profiles.wordpress.org"]
 ) {
-	display: inline-flex;
+	display: flex;
 	gap: 0.65rem;
 	align-items: center;
 }
