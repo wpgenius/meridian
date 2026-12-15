@@ -10,13 +10,41 @@ if ( ! function_exists( 'meridian_setup' ) ) :
 	 * Sets up theme defaults.
 	 *
 	 * Block themes get most theme supports automatically, so only the
-	 * stylesheets for the editor are added here.
+	 * stylesheets for the editor and the sidebar menu location are added
+	 * here. A classic menu assigned to that location fills the sidebar
+	 * until a menu is made in the Site Editor, and WordPress maps the
+	 * previous theme's main menu to it on theme switch.
 	 */
 	function meridian_setup() {
 		add_editor_style( array( 'assets/css/theme.css', 'assets/css/editor.css' ) );
+
+		register_nav_menus(
+			array(
+				'primary' => __( 'Sidebar menu', 'meridian' ),
+			)
+		);
 	}
 endif;
 add_action( 'after_setup_theme', 'meridian_setup' );
+
+if ( ! function_exists( 'meridian_navigation_fallback' ) ) :
+	/**
+	 * Lets the sidebar menu fall back to the site's pages.
+	 *
+	 * With no menu made in the Site Editor, WordPress copies a classic menu
+	 * into the Navigation block: the one in the primary location, or else
+	 * the most recently created one, which may be any leftover menu. This
+	 * copies a classic menu only when one is assigned to the Sidebar menu
+	 * location; otherwise the block lists the site's pages.
+	 *
+	 * @param bool $should_create Whether WordPress may create a fallback menu.
+	 * @return bool
+	 */
+	function meridian_navigation_fallback( $should_create ) {
+		return $should_create && has_nav_menu( 'primary' );
+	}
+endif;
+add_filter( 'wp_navigation_should_create_fallback', 'meridian_navigation_fallback' );
 
 if ( ! function_exists( 'meridian_enqueue_assets' ) ) :
 	/**
