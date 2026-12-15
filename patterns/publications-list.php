@@ -49,7 +49,7 @@ foreach ( $meridian_publications as $meridian_publication ) :
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3,"fontSize":"md"} -->
-<h3 class="wp-block-heading has-md-font-size"><a href="#"><?php echo esc_html( $meridian_publication['title'] ); ?></a></h3>
+<h3 class="wp-block-heading has-md-font-size"><?php echo esc_html( $meridian_publication['title'] ); ?></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"muted","fontSize":"sm"} -->

@@ -21,7 +21,7 @@
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button {"className":"meridian-icon-mail"} -->
-<div class="wp-block-button meridian-icon-mail"><a class="wp-block-button__link wp-element-button" href="#"><?php esc_html_e( 'Subscribe', 'meridian' ); ?></a></div>
+<div class="wp-block-button meridian-icon-mail"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( 'mailto:hello@example.com?subject=' . rawurlencode( __( 'Subscribe', 'meridian' ) ) ); ?>"><?php esc_html_e( 'Subscribe', 'meridian' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->

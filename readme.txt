@@ -61,6 +61,10 @@ A menu you create in Appearance > Editor > Navigation. If you have none yet, the
 
 No. The theme makes no requests to other sites and sets no cookies. When a visitor uses the colour mode toggle, their choice (light or dark) is saved in their own browser's local storage so the next page uses it; it is never sent to the server.
 
+= Where do the pattern buttons link? =
+
+So that every link works on a new site, the "Book a discovery call" and "Subscribe" buttons open an email to hello@example.com, "See recent work" goes to /work/ (the address of a page built with the "Work page" pattern) and "All posts" goes to your posts page. Replace hello@example.com with your own address, or point the buttons at your booking or signup page, in the Site Editor or the block editor.
+
 = How do I add a newsletter form? =
 
 Insert the "Newsletter card" pattern and replace its button with the form block from your newsletter plugin. The card styles the email field and button to match.
