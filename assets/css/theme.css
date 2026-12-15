@@ -166,7 +166,7 @@ body {
 	}
 
 	.meridian-shell .meridian-sidebar__brand,
-	.meridian-shell .meridian-sidebar-nav {
+	.meridian-shell nav.meridian-sidebar-nav {
 		position: sticky;
 		top: var(--meridian-admin-bar);
 		z-index: 20;
@@ -181,7 +181,7 @@ body {
 		padding: var(--wp--preset--spacing--3) var(--wp--preset--spacing--5);
 	}
 
-	.meridian-shell .meridian-sidebar-nav {
+	.meridian-shell nav.meridian-sidebar-nav {
 		grid-column: 2;
 		flex-direction: row;
 		align-items: center;
