@@ -1,7 +1,7 @@
 === Meridian ===
 Contributors: mkrndmane
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -50,6 +50,16 @@ Go to Appearance > Editor > Patterns > Template Parts > Sidebar (site header). Y
 = How do I add icons to menu items? =
 
 Select a menu item in the Navigation block, open Advanced and add one of these classes: meridian-icon-home, meridian-icon-work, meridian-icon-speaking, meridian-icon-writing, meridian-icon-now, meridian-icon-about, meridian-icon-mail, meridian-icon-globe, meridian-icon-location, meridian-icon-calendar, meridian-icon-chat, meridian-icon-arrow or meridian-icon-external. The same classes work on Buttons and Paragraphs.
+
+Menu links to X (Twitter), Facebook, Instagram, LinkedIn, GitHub, YouTube, Bluesky, Mastodon (mastodon.social), Threads, TikTok, Dribbble, Behance, Medium and WordPress.org show that site's icon automatically. Their classes (for example meridian-icon-github) work on Buttons and Paragraphs too.
+
+= Which menu does the sidebar show? =
+
+A menu you create in Appearance > Editor > Navigation. If you have none yet, the sidebar uses the classic menu assigned to the "Sidebar menu" location under Appearance > Menus, and otherwise lists your pages.
+
+= Does this theme collect any data? =
+
+No. The theme makes no requests to other sites and sets no cookies. When a visitor uses the colour mode toggle, their choice (light or dark) is saved in their own browser's local storage so the next page uses it; it is never sent to the server.
 
 = How do I add a newsletter form? =
 
@@ -123,8 +133,14 @@ Inter
 * Source: https://fontsource.org/fonts/inter
 
 Icons (in assets/css/theme.css)
-* Created for Meridian, (C) 2026 mkrndmane
+* Interface icons (home, work, mail, sun, moon and the other meridian-icon-* shapes): created for Meridian, (C) 2026 mkrndmane
 * License: GPLv2 or later
+
+Social icons (in assets/css/theme.css)
+* The X, Facebook, Instagram, LinkedIn, GitHub, YouTube, Bluesky, Mastodon, Threads, TikTok, Dribbble, Behance, Medium and WordPress shapes are copied from the WordPress Social Icons block, (C) WordPress contributors
+* License: GPLv2 or later
+* Source: https://github.com/WordPress/gutenberg/tree/trunk/packages/block-library/src/social-link
+* The brand names and logos are trademarks of their owners; they are used only to link to those services.
 
 Screenshot
 * Created for Meridian from the theme's own patterns and placeholder text, (C) 2026 mkrndmane

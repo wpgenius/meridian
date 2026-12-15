@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Meridian 1.1.1\n"
+"Project-Id-Version: Meridian 1.2.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/meridian\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-15T10:38:45+00:00\n"
+"POT-Creation-Date: 2026-12-15T11:30:55+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: meridian\n"
@@ -44,85 +44,89 @@ msgid "Sidebar menu"
 msgstr ""
 
 #: functions.php:85
-msgid "Switch to dark mode"
+msgid "Dark mode"
 msgstr ""
 
 #: functions.php:86
-msgid "Switch to light mode"
+msgid "Switch to dark mode"
 msgstr ""
 
-#: functions.php:113
-msgctxt "Block style"
-msgid "Eyebrow"
+#: functions.php:87
+msgid "Switch to light mode"
 msgstr ""
 
 #: functions.php:114
 msgctxt "Block style"
-msgid "Pill"
+msgid "Eyebrow"
 msgstr ""
 
 #: functions.php:115
 msgctxt "Block style"
-msgid "Badge"
+msgid "Pill"
 msgstr ""
 
-#: functions.php:118
+#: functions.php:116
 msgctxt "Block style"
-msgid "Card"
+msgid "Badge"
 msgstr ""
 
 #: functions.php:119
 msgctxt "Block style"
+msgid "Card"
+msgstr ""
+
+#: functions.php:120
+msgctxt "Block style"
 msgid "Rows"
 msgstr ""
 
-#: functions.php:122
+#: functions.php:123
 msgctxt "Block style"
 msgid "Dash"
 msgstr ""
 
-#: functions.php:125
+#: functions.php:126
 msgctxt "Block style"
 msgid "Dashed"
 msgstr ""
 
-#: functions.php:128
+#: functions.php:129
 msgctxt "Block style"
 msgid "Boxed"
 msgstr ""
 
-#: functions.php:155
+#: functions.php:156
 msgctxt "Block pattern category"
 msgid "Meridian: Sections"
 msgstr ""
 
-#: functions.php:156
+#: functions.php:157
 msgid "Hero, services, outcomes, talks, posts and call-to-action sections."
 msgstr ""
 
-#: functions.php:163
+#: functions.php:164
 msgctxt "Block pattern category"
 msgid "Meridian: Pages"
 msgstr ""
 
-#: functions.php:164
+#: functions.php:165
 msgid "Complete pages: home, work, speaking and now."
 msgstr ""
 
-#: functions.php:171
+#: functions.php:172
 msgctxt "Block pattern category"
 msgid "Meridian: Sidebar"
 msgstr ""
 
-#: functions.php:172
+#: functions.php:173
 msgid "Small blocks for the sidebar, such as an availability card."
 msgstr ""
 
-#: functions.php:241
+#: functions.php:242
 msgid "Post pages"
 msgstr ""
 
-#: functions.php:241
+#: functions.php:242
 msgid "Pages:"
 msgstr ""
 
@@ -364,6 +368,11 @@ msgstr ""
 
 #: patterns/hidden-sidebar.php:18
 msgid "Switch colour mode"
+msgstr ""
+
+#: patterns/hidden-sidebar.php:42
+msgctxt "Navigation menu label"
+msgid "Main"
 msgstr ""
 
 #: patterns/hidden-sidebar.php:59

@@ -12,7 +12,7 @@
 
 	var root = document.documentElement;
 	var media = window.matchMedia( '(prefers-color-scheme: dark)' );
-	var labels = window.meridianToggle || { dark: 'Switch to dark mode', light: 'Switch to light mode' };
+	var labels = window.meridianToggle || { name: 'Dark mode', dark: 'Switch to dark mode', light: 'Switch to light mode' };
 
 	function isDark() {
 		var chosen = root.getAttribute( 'data-theme' );
@@ -22,8 +22,9 @@
 	function update( buttons ) {
 		var dark = isDark();
 		buttons.forEach( function ( button ) {
+			// A toggle button keeps one name; aria-pressed says whether dark mode is on.
 			button.setAttribute( 'aria-pressed', dark ? 'true' : 'false' );
-			button.setAttribute( 'aria-label', dark ? labels.light : labels.dark );
+			button.setAttribute( 'aria-label', labels.name );
 			button.setAttribute( 'title', dark ? labels.light : labels.dark );
 		} );
 	}

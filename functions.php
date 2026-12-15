@@ -82,6 +82,7 @@ if ( ! function_exists( 'meridian_enqueue_assets' ) ) :
 			'meridian-theme',
 			'meridianToggle',
 			array(
+				'name'  => __( 'Dark mode', 'meridian' ),
 				'dark'  => __( 'Switch to dark mode', 'meridian' ),
 				'light' => __( 'Switch to light mode', 'meridian' ),
 			)

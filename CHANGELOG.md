@@ -9,6 +9,13 @@ Versions correspond to tags in this repository and to releases on WordPress.org.
 
 ## [Unreleased]
 
+### WordPress.org submission audit
+- Pages show their comments and comment form when comments are open (all three page templates)
+- Accessibility: reader-pane post titles are no longer headings, the sidebar menu has an accessible name, the colour toggle keeps one name and uses aria-pressed for its state, and the muted text colour meets WCAG AA contrast on every background
+- Right-to-left languages: quotes, the sidebar sub-menu indent, the current menu item marker, the reader list label and the next-post link are mirrored
+- The colour toggle shows the sun icon when the site follows a dark system setting
+- readme.txt: tested up to WordPress 7.2, attribution for the social icon shapes, FAQ entries for the sidebar menu and the colour preference stored in the browser
+
 ### Menu fixes (#43–#45)
 - Tablet: the top bar keeps the menu button, so a long menu no longer cuts off the site name or pushes the colour toggle down (#43)
 - Menu links to social sites (X, Facebook, Instagram, LinkedIn, GitHub, YouTube, Bluesky and more) show that site's icon; a `meridian-icon-NAME` class adds the same icons anywhere (#44)

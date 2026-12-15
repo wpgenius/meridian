@@ -324,13 +324,19 @@ body {
 		color: var(--wp--preset--color--contrast);
 	}
 
+	.rtl .meridian-sidebar-nav .current-menu-item > .wp-block-navigation-item__content,
+	.rtl .meridian-sidebar-nav .wp-block-navigation-item__content[aria-current="page"] {
+		box-shadow: inset -2px 0 0 var(--wp--preset--color--accent);
+	}
+
 	/* Sub-items stay open, indented with a short dash. */
 	.meridian-sidebar .wp-block-navigation .has-child .wp-block-navigation__submenu-container {
 		position: static;
 		width: auto;
 		min-width: 0;
 		height: auto;
-		padding: 0 0 0 1.1rem;
+		padding: 0;
+		padding-inline-start: 1.1rem;
 		overflow: visible;
 		visibility: visible;
 		opacity: 1;
@@ -453,9 +459,21 @@ body {
 	mask-image: var(--meridian-icon-sun);
 }
 
+/* With no saved choice the site follows the system, so the icon does too. */
+@media (prefers-color-scheme: dark) {
+
+	:root:not([data-theme]) .meridian-theme-toggle .wp-block-button__link::before {
+		mask-image: var(--meridian-icon-sun);
+	}
+}
+
 /* ------------------------------------------------------------------
  * Reader pane (post list beside a single post)
  * ------------------------------------------------------------------ */
+
+.meridian-reader-list__label {
+	padding-inline-start: 0.8rem;
+}
 
 .meridian-reader-list__inner {
 	padding: var(--wp--preset--spacing--8) var(--wp--preset--spacing--4);
@@ -955,6 +973,22 @@ pre {
 	border-radius: 8px;
 	background-color: var(--wp--preset--color--surface);
 	color: var(--wp--preset--color--contrast);
+}
+
+/* ------------------------------------------------------------------
+ * Right-to-left languages
+ * ------------------------------------------------------------------ */
+
+/* theme.json sets the quote bar and indent on the left; mirror them. */
+.rtl .wp-block-quote {
+	padding-right: var(--wp--preset--spacing--6);
+	padding-left: 0;
+	border-right: 2px solid var(--wp--preset--color--accent-soft);
+	border-left: 0;
+}
+
+.rtl .wp-block-post-navigation-link.has-text-align-right {
+	text-align: left;
 }
 
 /* ------------------------------------------------------------------
