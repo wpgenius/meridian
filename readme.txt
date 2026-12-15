@@ -75,6 +75,10 @@ Go to Appearance > Editor > Styles. Dark mode uses its own palette; it is in ass
 
 == Changelog ==
 
+= 1.2.2 - 2026-12-15 =
+
+* Fix: Placeholder # links in patterns
+
 = 1.2.1 - 2026-12-15 =
 
 * Fix: Show comments on pages
