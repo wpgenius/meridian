@@ -61,6 +61,14 @@ Go to Appearance > Editor > Styles. Dark mode uses its own palette; it is in ass
 
 == Changelog ==
 
+= 1.1.1 - 2026-12-15 =
+
+* Fix: Style classic content: image alignment, captions, shortcode galleries, preformatted text and embeds
+* Fix: Wrap long words in previous/next post links
+* Fix: Post lists overflow when a post has many categories
+* Fix: Posts without a title cannot be opened from post lists
+* Fix: Show page links for posts split with page breaks
+
 = 1.1.0 - 2026-12-14 =
 
 * Enhancement: Adopt the new design system: warm palette, Fraunces + Inter, buttons and tags
