@@ -39,7 +39,7 @@
 <hr class="wp-block-separator has-alpha-channel-opacity"/>
 <!-- /wp:separator -->
 
-<!-- wp:navigation {"className":"meridian-sidebar-nav","layout":{"type":"flex","orientation":"vertical"}} /-->
+<!-- wp:navigation {"ariaLabel":"<?php echo esc_attr_x( 'Main', 'Navigation menu label', 'meridian' ); ?>","className":"meridian-sidebar-nav","layout":{"type":"flex","orientation":"vertical"}} /-->
 
 <!-- wp:separator -->
 <hr class="wp-block-separator has-alpha-channel-opacity"/>
