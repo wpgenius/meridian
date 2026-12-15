@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Meridian 1.1.0\n"
+"Project-Id-Version: Meridian 1.1.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/meridian\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-15T06:30:10+00:00\n"
+"POT-Creation-Date: 2026-12-15T10:38:45+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: meridian\n"
@@ -39,86 +39,90 @@ msgstr ""
 msgid "https://profiles.wordpress.org/mkrndmane/"
 msgstr ""
 
-#: functions.php:57
-msgid "Switch to dark mode"
-msgstr ""
-
-#: functions.php:58
-msgid "Switch to light mode"
+#: functions.php:23
+msgid "Sidebar menu"
 msgstr ""
 
 #: functions.php:85
+msgid "Switch to dark mode"
+msgstr ""
+
+#: functions.php:86
+msgid "Switch to light mode"
+msgstr ""
+
+#: functions.php:113
 msgctxt "Block style"
 msgid "Eyebrow"
 msgstr ""
 
-#: functions.php:86
+#: functions.php:114
 msgctxt "Block style"
 msgid "Pill"
 msgstr ""
 
-#: functions.php:87
+#: functions.php:115
 msgctxt "Block style"
 msgid "Badge"
 msgstr ""
 
-#: functions.php:90
+#: functions.php:118
 msgctxt "Block style"
 msgid "Card"
 msgstr ""
 
-#: functions.php:91
+#: functions.php:119
 msgctxt "Block style"
 msgid "Rows"
 msgstr ""
 
-#: functions.php:94
+#: functions.php:122
 msgctxt "Block style"
 msgid "Dash"
 msgstr ""
 
-#: functions.php:97
+#: functions.php:125
 msgctxt "Block style"
 msgid "Dashed"
 msgstr ""
 
-#: functions.php:100
+#: functions.php:128
 msgctxt "Block style"
 msgid "Boxed"
 msgstr ""
 
-#: functions.php:127
+#: functions.php:155
 msgctxt "Block pattern category"
 msgid "Meridian: Sections"
 msgstr ""
 
-#: functions.php:128
+#: functions.php:156
 msgid "Hero, services, outcomes, talks, posts and call-to-action sections."
 msgstr ""
 
-#: functions.php:135
+#: functions.php:163
 msgctxt "Block pattern category"
 msgid "Meridian: Pages"
 msgstr ""
 
-#: functions.php:136
+#: functions.php:164
 msgid "Complete pages: home, work, speaking and now."
 msgstr ""
 
-#: functions.php:143
+#: functions.php:171
 msgctxt "Block pattern category"
 msgid "Meridian: Sidebar"
 msgstr ""
 
-#: functions.php:144
+#: functions.php:172
 msgid "Small blocks for the sidebar, such as an availability card."
 msgstr ""
 
-#: functions.php:213
+#: functions.php:241
 msgid "Post pages"
 msgstr ""
 
-#: functions.php:213
+#: functions.php:241
 msgid "Pages:"
 msgstr ""
 
