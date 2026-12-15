@@ -61,6 +61,12 @@ Go to Appearance > Editor > Styles. Dark mode uses its own palette; it is in ass
 
 == Changelog ==
 
+= 1.2.0 - 2026-12-15 =
+
+* Enhancement: Show icons for social links in the menu
+* Fix: Tablet top bar breaks when the menu has several links
+* Fix: Sidebar menu picks a random classic menu instead of the site's pages
+
 = 1.1.1 - 2026-12-15 =
 
 * Fix: Style classic content: image alignment, captions, shortcode galleries, preformatted text and embeds
