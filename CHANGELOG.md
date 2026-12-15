@@ -9,6 +9,11 @@ Versions correspond to tags in this repository and to releases on WordPress.org.
 
 ## [Unreleased]
 
+### Menu fixes (#43–#45)
+- Tablet: the top bar keeps the menu button, so a long menu no longer cuts off the site name or pushes the colour toggle down (#43)
+- Menu links to social sites (X, Facebook, Instagram, LinkedIn, GitHub, YouTube, Bluesky and more) show that site's icon; a `meridian-icon-NAME` class adds the same icons anywhere (#44)
+- New Sidebar menu location; with no menu assigned, the sidebar lists the site's pages instead of copying a random classic menu (#45)
+
 ### Theme Unit Test fixes (#37–#41)
 - Classic content: aligned images float and centre, captions fit the column, shortcode galleries use their column count, preformatted text and embeds no longer widen the page (#37)
 - Previous/next post links wrap long words (#38)
