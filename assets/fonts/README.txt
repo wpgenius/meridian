@@ -1,7 +1,7 @@
 Bundled fonts
 =============
 
-Meridian ships its fonts locally (no requests to third-party servers).
+Shaili ships its fonts locally (no requests to third-party servers).
 They are registered in theme.json through fontFace entries.
 
 Inter (variable, weights 100–900)

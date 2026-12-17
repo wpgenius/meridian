@@ -1,11 +1,11 @@
 <?php
 /**
- * Meridian functions and definitions.
+ * Shaili functions and definitions.
  *
- * @package Meridian
+ * @package Shaili
  */
 
-if ( ! function_exists( 'meridian_setup' ) ) :
+if ( ! function_exists( 'shaili_setup' ) ) :
 	/**
 	 * Sets up theme defaults.
 	 *
@@ -15,19 +15,19 @@ if ( ! function_exists( 'meridian_setup' ) ) :
 	 * until a menu is made in the Site Editor, and WordPress maps the
 	 * previous theme's main menu to it on theme switch.
 	 */
-	function meridian_setup() {
+	function shaili_setup() {
 		add_editor_style( array( 'assets/css/theme.css', 'assets/css/editor.css' ) );
 
 		register_nav_menus(
 			array(
-				'primary' => __( 'Sidebar menu', 'meridian' ),
+				'primary' => __( 'Sidebar menu', 'shaili' ),
 			)
 		);
 	}
 endif;
-add_action( 'after_setup_theme', 'meridian_setup' );
+add_action( 'after_setup_theme', 'shaili_setup' );
 
-if ( ! function_exists( 'meridian_navigation_fallback' ) ) :
+if ( ! function_exists( 'shaili_navigation_fallback' ) ) :
 	/**
 	 * Lets the sidebar menu fall back to the site's pages.
 	 *
@@ -40,35 +40,35 @@ if ( ! function_exists( 'meridian_navigation_fallback' ) ) :
 	 * @param bool $should_create Whether WordPress may create a fallback menu.
 	 * @return bool
 	 */
-	function meridian_navigation_fallback( $should_create ) {
+	function shaili_navigation_fallback( $should_create ) {
 		return $should_create && has_nav_menu( 'primary' );
 	}
 endif;
-add_filter( 'wp_navigation_should_create_fallback', 'meridian_navigation_fallback' );
+add_filter( 'wp_navigation_should_create_fallback', 'shaili_navigation_fallback' );
 
-if ( ! function_exists( 'meridian_enqueue_assets' ) ) :
+if ( ! function_exists( 'shaili_enqueue_assets' ) ) :
 	/**
 	 * Enqueues the theme styles and the colour mode script on the front end.
 	 */
-	function meridian_enqueue_assets() {
+	function shaili_enqueue_assets() {
 		$version = wp_get_theme()->get( 'Version' );
 
 		wp_enqueue_style(
-			'meridian-style',
+			'shaili-style',
 			get_template_directory_uri() . '/assets/css/theme.css',
 			array(),
 			$version
 		);
 
 		wp_enqueue_style(
-			'meridian-dark',
+			'shaili-dark',
 			get_template_directory_uri() . '/assets/css/dark.css',
-			array( 'meridian-style' ),
+			array( 'shaili-style' ),
 			$version
 		);
 
 		wp_enqueue_script(
-			'meridian-theme',
+			'shaili-theme',
 			get_template_directory_uri() . '/assets/js/theme.js',
 			array(),
 			$version,
@@ -79,54 +79,54 @@ if ( ! function_exists( 'meridian_enqueue_assets' ) ) :
 		);
 
 		wp_localize_script(
-			'meridian-theme',
-			'meridianToggle',
+			'shaili-theme',
+			'shailiToggle',
 			array(
-				'name'  => __( 'Dark mode', 'meridian' ),
-				'dark'  => __( 'Switch to dark mode', 'meridian' ),
-				'light' => __( 'Switch to light mode', 'meridian' ),
+				'name'  => __( 'Dark mode', 'shaili' ),
+				'dark'  => __( 'Switch to dark mode', 'shaili' ),
+				'light' => __( 'Switch to light mode', 'shaili' ),
 			)
 		);
 	}
 endif;
-add_action( 'wp_enqueue_scripts', 'meridian_enqueue_assets' );
+add_action( 'wp_enqueue_scripts', 'shaili_enqueue_assets' );
 
-if ( ! function_exists( 'meridian_color_mode_head_script' ) ) :
+if ( ! function_exists( 'shaili_color_mode_head_script' ) ) :
 	/**
 	 * Applies the visitor's saved colour mode before the page paints, so a
 	 * dark-mode visitor never sees a flash of the light palette.
 	 */
-	function meridian_color_mode_head_script() {
-		$script = "(function(){var d=document.documentElement;d.classList.add('meridian-js');try{var t=localStorage.getItem('meridian-theme');if(t==='dark'||t==='light'){d.setAttribute('data-theme',t);}}catch(e){}})();";
+	function shaili_color_mode_head_script() {
+		$script = "(function(){var d=document.documentElement;d.classList.add('shaili-js');try{var t=localStorage.getItem('shaili-theme');if(t==='dark'||t==='light'){d.setAttribute('data-theme',t);}}catch(e){}})();";
 		wp_print_inline_script_tag( $script );
 	}
 endif;
-add_action( 'wp_head', 'meridian_color_mode_head_script', 1 );
+add_action( 'wp_head', 'shaili_color_mode_head_script', 1 );
 
-if ( ! function_exists( 'meridian_register_block_styles' ) ) :
+if ( ! function_exists( 'shaili_register_block_styles' ) ) :
 	/**
 	 * Registers the theme's block style variations. Their CSS is in
 	 * assets/css/theme.css.
 	 */
-	function meridian_register_block_styles() {
+	function shaili_register_block_styles() {
 		$styles = array(
 			'core/paragraph'    => array(
-				'meridian-eyebrow' => _x( 'Eyebrow', 'Block style', 'meridian' ),
-				'meridian-pill'    => _x( 'Pill', 'Block style', 'meridian' ),
-				'meridian-badge'   => _x( 'Badge', 'Block style', 'meridian' ),
+				'shaili-eyebrow' => _x( 'Eyebrow', 'Block style', 'shaili' ),
+				'shaili-pill'    => _x( 'Pill', 'Block style', 'shaili' ),
+				'shaili-badge'   => _x( 'Badge', 'Block style', 'shaili' ),
 			),
 			'core/group'        => array(
-				'meridian-card' => _x( 'Card', 'Block style', 'meridian' ),
-				'meridian-rows' => _x( 'Rows', 'Block style', 'meridian' ),
+				'shaili-card' => _x( 'Card', 'Block style', 'shaili' ),
+				'shaili-rows' => _x( 'Rows', 'Block style', 'shaili' ),
 			),
 			'core/list'         => array(
-				'meridian-dash' => _x( 'Dash', 'Block style', 'meridian' ),
+				'shaili-dash' => _x( 'Dash', 'Block style', 'shaili' ),
 			),
 			'core/separator'    => array(
-				'meridian-dashed' => _x( 'Dashed', 'Block style', 'meridian' ),
+				'shaili-dashed' => _x( 'Dashed', 'Block style', 'shaili' ),
 			),
 			'core/social-links' => array(
-				'meridian-boxed' => _x( 'Boxed', 'Block style', 'meridian' ),
+				'shaili-boxed' => _x( 'Boxed', 'Block style', 'shaili' ),
 			),
 		);
 
@@ -143,41 +143,41 @@ if ( ! function_exists( 'meridian_register_block_styles' ) ) :
 		}
 	}
 endif;
-add_action( 'init', 'meridian_register_block_styles' );
+add_action( 'init', 'shaili_register_block_styles' );
 
-if ( ! function_exists( 'meridian_register_pattern_categories' ) ) :
+if ( ! function_exists( 'shaili_register_pattern_categories' ) ) :
 	/**
 	 * Registers the block pattern categories used by the theme's patterns.
 	 */
-	function meridian_register_pattern_categories() {
+	function shaili_register_pattern_categories() {
 		register_block_pattern_category(
-			'meridian-sections',
+			'shaili-sections',
 			array(
-				'label'       => _x( 'Meridian: Sections', 'Block pattern category', 'meridian' ),
-				'description' => __( 'Hero, services, outcomes, talks, posts and call-to-action sections.', 'meridian' ),
+				'label'       => _x( 'Shaili: Sections', 'Block pattern category', 'shaili' ),
+				'description' => __( 'Hero, services, outcomes, talks, posts and call-to-action sections.', 'shaili' ),
 			)
 		);
 
 		register_block_pattern_category(
-			'meridian-pages',
+			'shaili-pages',
 			array(
-				'label'       => _x( 'Meridian: Pages', 'Block pattern category', 'meridian' ),
-				'description' => __( 'Complete pages: home, work, speaking and now.', 'meridian' ),
+				'label'       => _x( 'Shaili: Pages', 'Block pattern category', 'shaili' ),
+				'description' => __( 'Complete pages: home, work, speaking and now.', 'shaili' ),
 			)
 		);
 
 		register_block_pattern_category(
-			'meridian-sidebar',
+			'shaili-sidebar',
 			array(
-				'label'       => _x( 'Meridian: Sidebar', 'Block pattern category', 'meridian' ),
-				'description' => __( 'Small blocks for the sidebar, such as an availability card.', 'meridian' ),
+				'label'       => _x( 'Shaili: Sidebar', 'Block pattern category', 'shaili' ),
+				'description' => __( 'Small blocks for the sidebar, such as an availability card.', 'shaili' ),
 			)
 		);
 	}
 endif;
-add_action( 'init', 'meridian_register_pattern_categories' );
+add_action( 'init', 'shaili_register_pattern_categories' );
 
-if ( ! function_exists( 'meridian_mark_current_post' ) ) :
+if ( ! function_exists( 'shaili_mark_current_post' ) ) :
 	/**
 	 * Marks the post being read in the reader pane's post list.
 	 *
@@ -191,7 +191,7 @@ if ( ! function_exists( 'meridian_mark_current_post' ) ) :
 	 * @param WP_Block $instance      The block instance.
 	 * @return string
 	 */
-	function meridian_mark_current_post( $block_content, $block, $instance ) {
+	function shaili_mark_current_post( $block_content, $block, $instance ) {
 		if ( ! is_singular() ) {
 			return $block_content;
 		}
@@ -213,9 +213,9 @@ if ( ! function_exists( 'meridian_mark_current_post' ) ) :
 		return $processor->get_updated_html();
 	}
 endif;
-add_filter( 'render_block_core/post-title', 'meridian_mark_current_post', 10, 3 );
+add_filter( 'render_block_core/post-title', 'shaili_mark_current_post', 10, 3 );
 
-if ( ! function_exists( 'meridian_post_page_links' ) ) :
+if ( ! function_exists( 'shaili_post_page_links' ) ) :
 	/**
 	 * Adds page links below a post split with page breaks.
 	 *
@@ -228,7 +228,7 @@ if ( ! function_exists( 'meridian_post_page_links' ) ) :
 	 * @param WP_Block $instance      The block instance.
 	 * @return string
 	 */
-	function meridian_post_page_links( $block_content, $block, $instance ) {
+	function shaili_post_page_links( $block_content, $block, $instance ) {
 		if ( ! is_singular() ) {
 			return $block_content;
 		}
@@ -239,7 +239,7 @@ if ( ! function_exists( 'meridian_post_page_links' ) ) :
 
 		$links = wp_link_pages(
 			array(
-				'before'      => '<nav class="meridian-page-links" aria-label="' . esc_attr__( 'Post pages', 'meridian' ) . '"><span class="meridian-page-links__label">' . esc_html__( 'Pages:', 'meridian' ) . '</span>',
+				'before'      => '<nav class="shaili-page-links" aria-label="' . esc_attr__( 'Post pages', 'shaili' ) . '"><span class="shaili-page-links__label">' . esc_html__( 'Pages:', 'shaili' ) . '</span>',
 				'after'       => '</nav>',
 				'link_before' => '',
 				'link_after'  => '',
@@ -250,4 +250,4 @@ if ( ! function_exists( 'meridian_post_page_links' ) ) :
 		return $block_content . $links;
 	}
 endif;
-add_filter( 'render_block_core/post-content', 'meridian_post_page_links', 10, 3 );
+add_filter( 'render_block_core/post-content', 'shaili_post_page_links', 10, 3 );

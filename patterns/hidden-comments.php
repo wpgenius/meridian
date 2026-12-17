@@ -1,10 +1,10 @@
 <?php
 /**
  * Title: Comments
- * Slug: meridian/hidden-comments
+ * Slug: shaili/hidden-comments
  * Inserter: no
  *
- * @package Meridian
+ * @package Shaili
  */
 
 ?>

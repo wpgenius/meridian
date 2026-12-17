@@ -1,10 +1,10 @@
 <?php
 /**
  * Title: Footer
- * Slug: meridian/hidden-footer
+ * Slug: shaili/hidden-footer
  * Inserter: no
  *
- * @package Meridian
+ * @package Shaili
  */
 
 ?>
@@ -23,8 +23,8 @@
 <?php
 printf(
 	/* translators: %s: link to WordPress.org */
-	esc_html__( 'Proudly powered by %s', 'meridian' ),
-	'<a href="' . esc_url( __( 'https://wordpress.org', 'meridian' ) ) . '" rel="nofollow">WordPress</a>'
+	esc_html__( 'Proudly powered by %s', 'shaili' ),
+	'<a href="' . esc_url( __( 'https://wordpress.org', 'shaili' ) ) . '" rel="nofollow">WordPress</a>'
 );
 ?>
 </p>

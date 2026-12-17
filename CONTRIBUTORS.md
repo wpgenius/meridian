@@ -1,6 +1,6 @@
 # Contributors
 
-Thank you to everyone who has contributed to the Meridian WordPress block theme.
+Thank you to everyone who has contributed to the Shaili WordPress block theme.
 
 ## Core
 

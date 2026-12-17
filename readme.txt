@@ -1,4 +1,4 @@
-=== Meridian ===
+=== Shaili ===
 Contributors: mkrndmane
 Requires at least: 6.6
 Tested up to: 7.2
@@ -10,7 +10,7 @@ A minimal personal brand block theme with the site header as a sidebar.
 
 == Description ==
 
-Meridian is a block theme for personal brand websites: consultants, coaches, speakers, writers and independent professionals.
+Shaili is a block theme for personal brand websites: consultants, coaches, speakers, writers and independent professionals.
 
 The site header is a full-height sticky sidebar on the left. It holds your photo, name and tagline, an availability card, a call-to-action button, an icon menu and your contact links. Your content scrolls beside it in a calm reading column, and the footer sits at the end. On phones the sidebar becomes a slim bar with a menu button, and your details move below the content.
 
@@ -21,7 +21,7 @@ Features:
 * Ready-made pages you can pick when you create a page: Home, Work (case studies), Speaking and Now.
 * Section patterns: hero, services, toolkit tags, community highlights, testimonial, recent posts, next step, newsletter card, outcomes, talks, speaking topics, experience timeline and publications.
 * Block styles: Eyebrow and Pill and Badge for paragraphs, Card and Rows for groups, Dash for lists, Dashed for separators, Boxed for social icons.
-* Menu icons: add a class such as meridian-icon-home to a menu item (see the FAQ).
+* Menu icons: add a class such as shaili-icon-home to a menu item (see the FAQ).
 
 Templates: Blog, Single Post (with post list), Page, Archive, Search and 404, plus "Page without title", "Wide page" and "Single post without post list".
 
@@ -30,18 +30,18 @@ Fonts (Fraunces and Inter) are bundled with the theme, so no requests are made t
 == Installation ==
 
 1. In your admin panel, go to Appearance > Themes and click Add New Theme.
-2. Search for Meridian, then click Install and Activate.
+2. Search for Shaili, then click Install and Activate.
 3. Go to Appearance > Editor to customize your site.
 
 == Frequently Asked Questions ==
 
 = Does this theme require any plugins? =
 
-No. Meridian works with WordPress core blocks and the Site Editor only.
+No. Shaili works with WordPress core blocks and the Site Editor only.
 
 = How do I build the home page? =
 
-Go to Pages > Add New. In the pattern picker choose "Home page" (or insert it from the "Meridian: Pages" category). In the page settings pick the "Page without title" template, publish, then set the page as your homepage under Settings > Reading. The Work, Speaking and Now pages work the same way.
+Go to Pages > Add New. In the pattern picker choose "Home page" (or insert it from the "Shaili: Pages" category). In the page settings pick the "Page without title" template, publish, then set the page as your homepage under Settings > Reading. The Work, Speaking and Now pages work the same way.
 
 = How do I edit the sidebar? =
 
@@ -49,9 +49,9 @@ Go to Appearance > Editor > Patterns > Template Parts > Sidebar (site header). Y
 
 = How do I add icons to menu items? =
 
-Select a menu item in the Navigation block, open Advanced and add one of these classes: meridian-icon-home, meridian-icon-work, meridian-icon-speaking, meridian-icon-writing, meridian-icon-now, meridian-icon-about, meridian-icon-mail, meridian-icon-globe, meridian-icon-location, meridian-icon-calendar, meridian-icon-chat, meridian-icon-arrow or meridian-icon-external. The same classes work on Buttons and Paragraphs.
+Select a menu item in the Navigation block, open Advanced and add one of these classes: shaili-icon-home, shaili-icon-work, shaili-icon-speaking, shaili-icon-writing, shaili-icon-now, shaili-icon-about, shaili-icon-mail, shaili-icon-globe, shaili-icon-location, shaili-icon-calendar, shaili-icon-chat, shaili-icon-arrow or shaili-icon-external. The same classes work on Buttons and Paragraphs.
 
-Menu links to X (Twitter), Facebook, Instagram, LinkedIn, GitHub, YouTube, Bluesky, Mastodon (mastodon.social), Threads, TikTok, Dribbble, Behance, Medium and WordPress.org show that site's icon automatically. Their classes (for example meridian-icon-github) work on Buttons and Paragraphs too.
+Menu links to X (Twitter), Facebook, Instagram, LinkedIn, GitHub, YouTube, Bluesky, Mastodon (mastodon.social), Threads, TikTok, Dribbble, Behance, Medium and WordPress.org show that site's icon automatically. Their classes (for example shaili-icon-github) work on Buttons and Paragraphs too.
 
 = Which menu does the sidebar show? =
 
@@ -126,8 +126,8 @@ Go to Appearance > Editor > Styles. Dark mode uses its own palette; it is in ass
 
 == Copyright ==
 
-Meridian WordPress Theme, (C) 2024-2026 mkrndmane
-Meridian is distributed under the terms of the GNU GPL.
+Shaili WordPress Theme, (C) 2024-2026 mkrndmane
+Shaili is distributed under the terms of the GNU GPL.
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -154,7 +154,7 @@ Inter
 * Source: https://fontsource.org/fonts/inter
 
 Icons (in assets/css/theme.css)
-* Interface icons (home, work, mail, sun, moon and the other meridian-icon-* shapes): created for Meridian, (C) 2026 mkrndmane
+* Interface icons (home, work, mail, sun, moon and the other shaili-icon-* shapes): created for Shaili, (C) 2026 mkrndmane
 * License: GPLv2 or later
 
 Social icons (in assets/css/theme.css)
@@ -164,5 +164,5 @@ Social icons (in assets/css/theme.css)
 * The brand names and logos are trademarks of their owners; they are used only to link to those services.
 
 Screenshot
-* Created for Meridian from the theme's own patterns and placeholder text, (C) 2026 mkrndmane
+* Created for Shaili from the theme's own patterns and placeholder text, (C) 2026 mkrndmane
 * License: GPLv2 or later

@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
-<ruleset name="Meridian">
-	<description>Coding standards for the Meridian theme.</description>
+<ruleset name="Shaili">
+	<description>Coding standards for the Shaili theme.</description>
 
 	<file>.</file>
 
@@ -30,7 +30,7 @@
 	<rule ref="WordPress.WP.I18n">
 		<properties>
 			<property name="text_domain" type="array">
-				<element value="meridian"/>
+				<element value="shaili"/>
 			</property>
 		</properties>
 	</rule>
@@ -38,7 +38,7 @@
 	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
 		<properties>
 			<property name="prefixes" type="array">
-				<element value="meridian"/>
+				<element value="shaili"/>
 			</property>
 		</properties>
 	</rule>

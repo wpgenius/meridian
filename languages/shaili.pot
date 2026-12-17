@@ -2,31 +2,31 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Meridian 1.2.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/meridian\n"
+"Project-Id-Version: Shaili 1.2.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/shaili\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-15T11:30:55+00:00\n"
+"POT-Creation-Date: 2026-12-17T18:13:17+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
-"X-Domain: meridian\n"
+"X-Domain: shaili\n"
 
 #. Theme Name of the theme
 #: style.css:2
-msgid "Meridian"
+msgid "Shaili"
 msgstr ""
 
 #. Theme URI of the theme
 #: style.css:3
-msgid "https://github.com/wpgenius/meridian"
+msgid "https://github.com/wpgenius/shaili"
 msgstr ""
 
 #. Description of the theme
 #: style.css:6
-msgid "Meridian is a minimal personal brand block theme with the site header as a sidebar. A full-height sticky sidebar holds your name, an availability card, a call to action, an icon menu and your contact links, while your content scrolls beside it. It includes a light and a dark mode with a visitor toggle, a three-pane reader for blog posts, and ready-made pages for home, work, speaking and now. Everything is editable in the Site Editor."
+msgid "Shaili is a minimal personal brand block theme with the site header as a sidebar. A full-height sticky sidebar holds your name, an availability card, a call to action, an icon menu and your contact links, while your content scrolls beside it. It includes a light and a dark mode with a visitor toggle, a three-pane reader for blog posts, and ready-made pages for home, work, speaking and now. Everything is editable in the Site Editor."
 msgstr ""
 
 #. Author of the theme
@@ -97,7 +97,7 @@ msgstr ""
 
 #: functions.php:156
 msgctxt "Block pattern category"
-msgid "Meridian: Sections"
+msgid "Shaili: Sections"
 msgstr ""
 
 #: functions.php:157
@@ -106,7 +106,7 @@ msgstr ""
 
 #: functions.php:164
 msgctxt "Block pattern category"
-msgid "Meridian: Pages"
+msgid "Shaili: Pages"
 msgstr ""
 
 #: functions.php:165
@@ -115,7 +115,7 @@ msgstr ""
 
 #: functions.php:172
 msgctxt "Block pattern category"
-msgid "Meridian: Sidebar"
+msgid "Shaili: Sidebar"
 msgstr ""
 
 #: functions.php:173
@@ -229,6 +229,12 @@ msgstr ""
 #: patterns/hero.php:33
 #: patterns/hidden-sidebar.php:33
 #: patterns/next-step.php:31
+msgid "Discovery call"
+msgstr ""
+
+#: patterns/hero.php:33
+#: patterns/hidden-sidebar.php:33
+#: patterns/next-step.php:31
 msgid "Book a discovery call"
 msgstr ""
 
@@ -328,7 +334,7 @@ msgstr ""
 
 #: patterns/hidden-reader-list.php:13
 #: patterns/hidden-writing-header.php:13
-#: patterns/recent-posts.php:16
+#: patterns/recent-posts.php:19
 #: patterns/toolkit-tags.php:17
 msgid "Writing"
 msgstr ""
@@ -824,16 +830,16 @@ msgctxt "Pattern description"
 msgid "The three latest posts as a clean list with date and category, and a link to all posts."
 msgstr ""
 
-#: patterns/recent-posts.php:13
+#: patterns/recent-posts.php:16
 msgctxt "Block name"
 msgid "Recent posts"
 msgstr ""
 
-#: patterns/recent-posts.php:21
+#: patterns/recent-posts.php:24
 msgid "Recent posts"
 msgstr ""
 
-#: patterns/recent-posts.php:25
+#: patterns/recent-posts.php:28
 msgid "All posts →"
 msgstr ""
 

@@ -1,6 +1,6 @@
 # Style Variations
 
-This folder contains JSON style variations for the Meridian block theme.
+This folder contains JSON style variations for the Shaili block theme.
 
 WordPress automatically discovers any `.json` file placed here and presents it
 as a selectable design variation in the Site Editor under **Styles → Browse styles**.

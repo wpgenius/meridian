@@ -1,16 +1,16 @@
 <?php
 /**
  * Title: Reader post list
- * Slug: meridian/hidden-reader-list
+ * Slug: shaili/hidden-reader-list
  * Inserter: no
  *
- * @package Meridian
+ * @package Shaili
  */
 
 ?>
-<!-- wp:group {"className":"meridian-reader-list__inner","style":{"spacing":{"blockGap":"var:preset|spacing|3"}},"layout":{"type":"default"}} -->
-<div class="wp-block-group meridian-reader-list__inner"><!-- wp:paragraph {"className":"is-style-meridian-eyebrow meridian-reader-list__label"} -->
-<p class="is-style-meridian-eyebrow meridian-reader-list__label"><?php esc_html_e( 'Writing', 'meridian' ); ?></p>
+<!-- wp:group {"className":"shaili-reader-list__inner","style":{"spacing":{"blockGap":"var:preset|spacing|3"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group shaili-reader-list__inner"><!-- wp:paragraph {"className":"is-style-shaili-eyebrow shaili-reader-list__label"} -->
+<p class="is-style-shaili-eyebrow shaili-reader-list__label"><?php esc_html_e( 'Writing', 'shaili' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:query {"queryId":20,"query":{"perPage":30,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false}} -->
