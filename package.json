@@ -1,8 +1,8 @@
 {
-	"name": "meridian",
+	"name": "shaili",
 	"version": "1.0.0",
 	"private": true,
-	"description": "Meridian: a personal brand block theme for thought leaders, coaches and executives.",
+	"description": "Shaili: a personal brand block theme for thought leaders, coaches and executives.",
 	"license": "GPL-2.0-or-later",
 	"engines": {
 		"node": "^20.19.0 || >=22.12.0"

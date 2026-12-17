@@ -1,12 +1,12 @@
 /**
- * Meridian dark mode.
+ * Shaili dark mode.
  *
  * Overrides the colour presets from theme.json. It applies when the visitor
  * picks dark with the toggle (data-theme="dark" on <html>), or when their
  * system prefers dark and they haven't picked a mode. Loaded on the front
  * end only, so the editor always shows the light palette.
  *
- * @package Meridian
+ * @package Shaili
  */
 
 :root[data-theme="dark"] {

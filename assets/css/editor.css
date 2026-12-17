@@ -1,17 +1,17 @@
 /**
- * Meridian editor-only styles.
+ * Shaili editor-only styles.
  *
  * In the editor the colour mode toggle shows its label, so it can be found
  * and edited. On the front end it is an icon button.
  *
- * @package Meridian
+ * @package Shaili
  */
 
-.meridian-theme-toggle {
+.shaili-theme-toggle {
 	display: block;
 }
 
-.meridian-theme-toggle .wp-block-button__link {
+.shaili-theme-toggle .wp-block-button__link {
 	width: auto;
 	padding: 0 0.6rem 0 2rem;
 	overflow: visible;
@@ -19,6 +19,6 @@
 	text-indent: 0;
 }
 
-.meridian-theme-toggle .wp-block-button__link::before {
+.shaili-theme-toggle .wp-block-button__link::before {
 	inset: 0 auto 0 0.6rem;
 }

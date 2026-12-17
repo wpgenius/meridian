@@ -1,4 +1,4 @@
-# Meridian WordPress Block Theme
+# Shaili WordPress Block Theme
 
 [![Latest release](https://img.shields.io/github/v/release/wpgenius/meridian)](https://github.com/wpgenius/meridian/releases/latest)
 [![CI](https://github.com/wpgenius/meridian/actions/workflows/ci.yml/badge.svg)](https://github.com/wpgenius/meridian/actions/workflows/ci.yml)
@@ -18,7 +18,7 @@ A minimal personal brand block theme with the site header as a sidebar, for cons
 - **Page patterns** offered when you create a page: Home, Work (outcomes), Speaking and Now.
 - **Section patterns**: hero, services, toolkit tags, community highlights, testimonial, recent posts, next step, newsletter card, outcomes, talks, speaking topics, experience timeline, publications, page intro and an availability card.
 - **Block styles**: Eyebrow, Pill and Badge (paragraph), Card and Rows (group), Dash (list), Dashed (separator), Boxed (social icons).
-- **Menu icons** via CSS classes such as `meridian-icon-home` on a menu item, button or paragraph.
+- **Menu icons** via CSS classes such as `shaili-icon-home` on a menu item, button or paragraph.
 - **Templates**: Blog, Single Post, Page, Archive, Search, 404, plus *Page without title*, *Wide page* and *Single post without post list*.
 - **Accessible**: core skip link, visible focus styles, AA-contrast colours in both modes, a real `<button>` for the colour toggle with `aria-pressed`.
 - **Translation-ready**: all text lives in patterns; `.pot` file in `/languages`.
@@ -33,14 +33,14 @@ A minimal personal brand block theme with the site header as a sidebar, for cons
 ### From WordPress Admin
 
 1. Go to **Appearance > Themes > Add New**
-2. Search for **Meridian**
+2. Search for **Shaili**
 3. Click **Install** then **Activate**
 
 ### Manual / Development
 
 **Option A — Clone directly into themes:**
 ```bash
-git clone https://github.com/wpgenius/meridian.git wp-content/themes/meridian
+git clone https://github.com/wpgenius/meridian.git wp-content/themes/shaili
 ```
 
 **Option B — Docker (recommended for local dev):**
@@ -67,7 +67,7 @@ issue  →  branch  →  pull request (Closes #N)  →  squash merge to main  �
   1. releases only if the theme zip would change (everything [`.distignore`](.distignore) doesn't exclude, compared with the last release). Docs, CI and config changes don't release;
   2. bumps the version: patch by default, or minor/major with the `release:minor` / `release:major` label on the PR;
   3. writes the new version into `style.css` and a changelog entry into `readme.txt`, and commits that to `main`;
-  4. tags the commit and publishes a GitHub release with `meridian.zip`. That zip is what you upload to WordPress.org.
+  4. tags the commit and publishes a GitHub release with `shaili.zip`. That zip is what you upload to WordPress.org.
 - **Changelog lines are the closed issues' titles**, prefixed by their type label (`security`, `enhancement`, `bug`/`fix`, `maintenance`). `changelog:skip` hides a dev-only issue's line; `release:skip` on a PR holds a change back until the next release.
 - **Deploys are off.** The [Deploy workflow](.github/workflows/deploy.yml) runs only while the repo variable `DEPLOY_ENABLED` is `true`, to the target in `DEPLOY_METHOD` (`ftps` or `ssh`; the `wporg` method is for plugins only).
 
@@ -100,7 +100,7 @@ Dark mode colours are in `assets/css/dark.css`; they override the `theme.json` p
 ## File Structure
 
 ```
-meridian/                   ← repo root = the theme (https://github.com/wpgenius/meridian)
+meridian/                 ← repo root = the theme "shaili" (https://github.com/wpgenius/meridian)
 ├── .docker/uploads.ini     # PHP upload config for Docker
 ├── .github/                # Workflows (CI, release, deploy, linked issue), scripts, issue forms, Playground blueprint
 ├── bin/setup-github.sh     # Applies the GitHub settings (labels, ruleset, deploy key)
@@ -110,7 +110,7 @@ meridian/                   ← repo root = the theme (https://github.com/wpgeni
 │   ├── css/editor.css      # Editor-only tweaks
 │   ├── fonts/              # Bundled Fraunces + Inter (OFL)
 │   └── js/theme.js         # Colour mode toggle
-├── languages/meridian.pot  # Translation template (wp i18n make-pot)
+├── languages/shaili.pot  # Translation template (wp i18n make-pot)
 ├── parts/                  # sidebar (site header), footer, post-list (reader pane)
 ├── patterns/
 │   ├── page-*.php          # Full pages: home, work, speaking, now
@@ -135,13 +135,13 @@ meridian/                   ← repo root = the theme (https://github.com/wpgeni
 - [x] `theme.json` version 3 (requires WordPress 6.6)
 - [x] Fonts bundled locally — no third-party requests
 - [x] All user-facing strings translatable; template text lives in patterns
-- [x] Unique `meridian_` prefix for PHP functions
+- [x] Unique `shaili_` prefix for PHP functions
 - [x] No custom post types, blocks or shortcodes (icons and the colour toggle use classes on core blocks)
 - [x] `screenshot.png` at 1200×900, created from the theme itself
 - [x] All patterns, templates and parts pass block validation
-- [ ] Run the Theme Check plugin — resolve all errors/warnings
-- [ ] Test with the Theme Unit Test data
-- [ ] Confirm the name "Meridian" is free on WordPress.org
+- [x] Run the Theme Check plugin — resolve all errors/warnings
+- [x] Test with the Theme Unit Test data
+- [x] Confirm the name "Shaili" is free on WordPress.org (renamed from "Meridian", which collided with a theme from outside WordPress.org)
 - [ ] Submit at https://wordpress.org/themes/upload/
 
 ## Changelog
@@ -150,6 +150,6 @@ See [CHANGELOG.md](CHANGELOG.md) for the full version history.
 
 ## License
 
-Meridian is licensed under the [GNU General Public License v2 or later](https://www.gnu.org/licenses/gpl-2.0.html).
+Shaili is licensed under the [GNU General Public License v2 or later](https://www.gnu.org/licenses/gpl-2.0.html).
 
 Fraunces and Inter fonts: SIL Open Font License 1.1 — see `assets/fonts/`.

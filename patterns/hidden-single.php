@@ -1,10 +1,10 @@
 <?php
 /**
  * Title: Single post content
- * Slug: meridian/hidden-single
+ * Slug: shaili/hidden-single
  * Inserter: no
  *
- * @package Meridian
+ * @package Shaili
  */
 
 ?>
@@ -12,8 +12,8 @@
 <div class="wp-block-group" style="margin-bottom:var(--wp--preset--spacing--10)"><!-- wp:group {"style":{"spacing":{"blockGap":"0.4em"}},"layout":{"type":"flex","flexWrap":"wrap"}} -->
 <div class="wp-block-group"><!-- wp:post-date /-->
 
-<!-- wp:paragraph {"className":"meridian-meta-sep","fontSize":"xs"} -->
-<p class="meridian-meta-sep has-xs-font-size">&middot;</p>
+<!-- wp:paragraph {"className":"shaili-meta-sep","fontSize":"xs"} -->
+<p class="shaili-meta-sep has-xs-font-size">&middot;</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:post-terms {"term":"category"} /--></div>
@@ -26,6 +26,6 @@
 
 <!-- wp:post-content {"align":"full","layout":{"type":"constrained"}} /-->
 
-<!-- wp:pattern {"slug":"meridian/hidden-post-meta"} /-->
+<!-- wp:pattern {"slug":"shaili/hidden-post-meta"} /-->
 
-<!-- wp:pattern {"slug":"meridian/hidden-comments"} /-->
+<!-- wp:pattern {"slug":"shaili/hidden-comments"} /-->

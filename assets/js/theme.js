@@ -1,18 +1,18 @@
 /**
- * Meridian: colour mode toggle.
+ * Shaili: colour mode toggle.
  *
- * Turns any Button block with the class "meridian-theme-toggle" into a
+ * Turns any Button block with the class "shaili-theme-toggle" into a
  * light/dark switch. The choice is stored in localStorage; without a stored
  * choice the site follows the visitor's system setting.
  *
- * @package Meridian
+ * @package Shaili
  */
 ( function () {
 	'use strict';
 
 	var root = document.documentElement;
 	var media = window.matchMedia( '(prefers-color-scheme: dark)' );
-	var labels = window.meridianToggle || { name: 'Dark mode', dark: 'Switch to dark mode', light: 'Switch to light mode' };
+	var labels = window.shailiToggle || { name: 'Dark mode', dark: 'Switch to dark mode', light: 'Switch to light mode' };
 
 	function isDark() {
 		var chosen = root.getAttribute( 'data-theme' );
@@ -31,7 +31,7 @@
 
 	function init() {
 		var buttons = Array.prototype.slice.call(
-			document.querySelectorAll( '.meridian-theme-toggle .wp-block-button__link' )
+			document.querySelectorAll( '.shaili-theme-toggle .wp-block-button__link' )
 		);
 
 		if ( ! buttons.length ) {
@@ -49,7 +49,7 @@
 				event.preventDefault();
 				root.setAttribute( 'data-theme', next );
 				try {
-					window.localStorage.setItem( 'meridian-theme', next );
+					window.localStorage.setItem( 'shaili-theme', next );
 				} catch ( e ) {}
 				update( buttons );
 			} );

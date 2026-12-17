@@ -9,6 +9,10 @@ Versions correspond to tags in this repository and to releases on WordPress.org.
 
 ## [Unreleased]
 
+### Renamed to Shaili
+- The theme is now called Shaili (slug `shaili`): WordPress.org reported that another theme called "Meridian" from outside the directory is active on 400+ sites. The text domain, translation file, function, class, handle and pattern prefixes all changed from meridian to shaili
+- The sidebar website link shows the site's own address instead of example.com
+
 ### Pattern links
 - Pattern buttons and links no longer point to "#": the call and subscribe buttons open an email, "See recent work" goes to /work/, "All posts" goes to the posts page, and the demo publication titles are plain text
 

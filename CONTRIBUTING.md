@@ -1,6 +1,6 @@
-# Contributing to Meridian
+# Contributing to Shaili
 
-Thank you for your interest in contributing. Meridian is a WordPress Full Site Editing block theme, so contributions touch HTML templates, block patterns (PHP), `theme.json`, CSS, and occasionally PHP functions.
+Thank you for your interest in contributing. Shaili is a WordPress Full Site Editing block theme, so contributions touch HTML templates, block patterns (PHP), `theme.json`, CSS, and occasionally PHP functions.
 
 ---
 
@@ -24,7 +24,7 @@ Open an issue with the label `enhancement` and describe:
 - How it fits a personal brand / portfolio theme
 - Whether it requires new PHP, new CSS, or only block markup
 
-Keep the theme's scope in mind: Meridian is intentionally focused on personal brand sites. Features that belong in a plugin (custom post types, shortcodes, dynamic functionality) are out of scope.
+Keep the theme's scope in mind: Shaili is intentionally focused on personal brand sites. Features that belong in a plugin (custom post types, shortcodes, dynamic functionality) are out of scope.
 
 ---
 
@@ -46,7 +46,7 @@ PRs are reviewed by the maintainer. Small focused changes are easier to review a
 ### PHP
 
 - Follow the [WordPress PHP Coding Standards](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/php/).
-- All functions, hooks, and globals must use the `meridian_` prefix.
+- All functions, hooks, and globals must use the `shaili_` prefix.
 - No shortcodes, custom post types, or custom blocks — core blocks only.
 - Escape all output: `esc_html__()`, `esc_attr__()`, `esc_url()`, `wp_kses_post()`.
 
@@ -56,14 +56,14 @@ PRs are reviewed by the maintainer. Small focused changes are easier to review a
 - Use theme preset references (`var:preset|color|primary`, `var:preset|spacing|6`) — never hardcode hex values or pixel sizes that duplicate `theme.json` tokens.
 - Remove `id` attributes from image blocks and `queryId` from query blocks before committing.
 - Internationalize all user-visible strings with `esc_html__()` or `esc_html_x()`.
-- Assign patterns to the appropriate category: `meridian-hero` for hero/profile sections, `meridian-content` for everything else.
+- Assign patterns to the appropriate category: `shaili-hero` for hero/profile sections, `shaili-content` for everything else.
 - Validate block markup before committing: copy the pattern into the editor and make sure no block shows "unexpected or invalid content".
 
 ### Templates & Template Parts (`templates/*.html`, `parts/*.html`)
 
-- Pure block markup — no PHP, no inline scripts. Put any user-facing text in a hidden pattern and reference it with `<!-- wp:pattern {"slug":"meridian/hidden-…"} /-->` so it can be translated.
+- Pure block markup — no PHP, no inline scripts. Put any user-facing text in a hidden pattern and reference it with `<!-- wp:pattern {"slug":"shaili/hidden-…"} /-->` so it can be translated.
 - All spacing, color, and typography values must reference `theme.json` presets via `var:preset|…` notation.
-- Remove the `theme` attribute from `wp:template-part` references before committing (e.g. use `{"slug":"header"}` not `{"slug":"header","theme":"meridian"}`).
+- Remove the `theme` attribute from `wp:template-part` references before committing (e.g. use `{"slug":"header"}` not `{"slug":"header","theme":"shaili"}`).
 
 ### `theme.json`
 
@@ -76,7 +76,7 @@ PRs are reviewed by the maintainer. Small focused changes are easier to review a
 - Follow the [WordPress CSS Coding Standards](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/css/).
 - Use `var(--wp--preset--…)` custom properties — never hardcode colors, font families, or spacing values that exist as `theme.json` presets.
 - `theme.css` loads on the front end and in the editor; keep it limited to what `theme.json` cannot express.
-- Scope component styles to `meridian-` classes (`.meridian-card`, `.meridian-timeline__item`, etc.) rather than generic element selectors.
+- Scope component styles to `shaili-` classes (`.shaili-card`, `.shaili-timeline__item`, etc.) rather than generic element selectors.
 - Use logical properties (`border-inline-start`, `padding-inline-end`) so RTL works without overrides, and avoid `!important`.
 
 ---
