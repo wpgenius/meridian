@@ -75,6 +75,11 @@ Go to Appearance > Editor > Styles. Dark mode uses its own palette; it is in ass
 
 == Changelog ==
 
+= 1.2.3 - 2026-12-17 =
+
+* Fix: Rename the theme to Shaili (name collision on WordPress.org)
+* Fix: Sidebar website link points to example.com
+
 = 1.2.2 - 2026-12-15 =
 
 * Fix: Placeholder # links in patterns
