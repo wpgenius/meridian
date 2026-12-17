@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to the Meridian WordPress block theme are documented here.
+All notable changes to the Shaili WordPress block theme are documented here.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions correspond to tags in this repository and to releases on WordPress.org.
@@ -11,6 +11,7 @@ Versions correspond to tags in this repository and to releases on WordPress.org.
 
 ### Renamed to Shaili
 - The theme is now called Shaili (slug `shaili`): WordPress.org reported that another theme called "Meridian" from outside the directory is active on 400+ sites. The text domain, translation file, function, class, handle and pattern prefixes all changed from meridian to shaili
+- The GitHub repository moved to wpgenius/shaili, so the release zip is shaili.zip with a shaili/ folder (old URLs redirect)
 - The sidebar website link shows the site's own address instead of example.com
 
 ### Pattern links
@@ -25,7 +26,7 @@ Versions correspond to tags in this repository and to releases on WordPress.org.
 
 ### Menu fixes (#43–#45)
 - Tablet: the top bar keeps the menu button, so a long menu no longer cuts off the site name or pushes the colour toggle down (#43)
-- Menu links to social sites (X, Facebook, Instagram, LinkedIn, GitHub, YouTube, Bluesky and more) show that site's icon; a `meridian-icon-NAME` class adds the same icons anywhere (#44)
+- Menu links to social sites (X, Facebook, Instagram, LinkedIn, GitHub, YouTube, Bluesky and more) show that site's icon; a `shaili-icon-NAME` class adds the same icons anywhere (#44)
 - New Sidebar menu location; with no menu assigned, the sidebar lists the site's pages instead of copying a random classic menu (#45)
 
 ### Theme Unit Test fixes (#37–#41)
@@ -59,7 +60,7 @@ Versions correspond to tags in this repository and to releases on WordPress.org.
 - Merged `global.css` and `editor.css` into `assets/css/theme.css`, removed every `!important`, switched to logical properties for RTL
 - Raised "Requires at least" to 6.6 (needed for `theme.json` v3), "Tested up to" 7.1; `left-sidebar` tag replaces `right-sidebar`; dropped `accessibility-ready`
 - Added `screenshot.png` and an original avatar placeholder; text colors raised to AA contrast
-- Removed unneeded theme supports, renamed the PHP prefix to `meridian_`, and regenerated `languages/meridian.pot`
+- Removed unneeded theme supports, renamed the PHP prefix to `shaili_`, and regenerated `languages/shaili.pot`
 
 ### Added
 - `templates/front-page.html` — dedicated static front page template using the 30/70 sidebar layout
@@ -90,5 +91,5 @@ Versions correspond to tags in this repository and to releases on WordPress.org.
 - GitHub Actions release workflow — builds and publishes a clean theme zip on version tag push
 - Docker Compose local development environment
 
-[Unreleased]: https://github.com/wpgenius/meridian/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/wpgenius/meridian/releases/tag/v1.0.0
+[Unreleased]: https://github.com/wpgenius/shaili/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/wpgenius/shaili/releases/tag/v1.0.0

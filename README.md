@@ -1,13 +1,13 @@
 # Shaili WordPress Block Theme
 
-[![Latest release](https://img.shields.io/github/v/release/wpgenius/meridian)](https://github.com/wpgenius/meridian/releases/latest)
-[![CI](https://github.com/wpgenius/meridian/actions/workflows/ci.yml/badge.svg)](https://github.com/wpgenius/meridian/actions/workflows/ci.yml)
-[![Release](https://github.com/wpgenius/meridian/actions/workflows/release.yml/badge.svg)](https://github.com/wpgenius/meridian/actions/workflows/release.yml)
+[![Latest release](https://img.shields.io/github/v/release/wpgenius/shaili)](https://github.com/wpgenius/shaili/releases/latest)
+[![CI](https://github.com/wpgenius/shaili/actions/workflows/ci.yml/badge.svg)](https://github.com/wpgenius/shaili/actions/workflows/ci.yml)
+[![Release](https://github.com/wpgenius/shaili/actions/workflows/release.yml/badge.svg)](https://github.com/wpgenius/shaili/actions/workflows/release.yml)
 [![License: GPL v2+](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
 
 A minimal personal brand block theme with the site header as a sidebar, for consultants, coaches, speakers and writers.
 
-[![Live Preview](https://img.shields.io/badge/Live%20Preview-Try%20in%20Playground-3858e9?style=for-the-badge&logo=wordpress)](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/wpgenius/meridian/main/.github/blueprints/playground.json)
+[![Live Preview](https://img.shields.io/badge/Live%20Preview-Try%20in%20Playground-3858e9?style=for-the-badge&logo=wordpress)](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/wpgenius/shaili/main/.github/blueprints/playground.json)
 
 ## Features
 
@@ -40,13 +40,13 @@ A minimal personal brand block theme with the site header as a sidebar, for cons
 
 **Option A — Clone directly into themes:**
 ```bash
-git clone https://github.com/wpgenius/meridian.git wp-content/themes/shaili
+git clone https://github.com/wpgenius/shaili.git wp-content/themes/shaili
 ```
 
 **Option B — Docker (recommended for local dev):**
 ```bash
-git clone https://github.com/wpgenius/meridian.git
-cd meridian
+git clone https://github.com/wpgenius/shaili.git
+cd shaili
 cp .env.example .env   # local database settings; edit if needed
 docker compose up -d
 ```
@@ -100,7 +100,7 @@ Dark mode colours are in `assets/css/dark.css`; they override the `theme.json` p
 ## File Structure
 
 ```
-meridian/                 ← repo root = the theme "shaili" (https://github.com/wpgenius/meridian)
+shaili/                   ← repo root = the theme "shaili" (https://github.com/wpgenius/shaili)
 ├── .docker/uploads.ini     # PHP upload config for Docker
 ├── .github/                # Workflows (CI, release, deploy, linked issue), scripts, issue forms, Playground blueprint
 ├── bin/setup-github.sh     # Applies the GitHub settings (labels, ruleset, deploy key)

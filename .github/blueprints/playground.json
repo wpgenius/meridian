@@ -10,7 +10,7 @@
       "step": "installTheme",
       "themeData": {
         "resource": "url",
-        "url": "https://github.com/wpgenius/meridian/releases/latest/download/shaili.zip"
+        "url": "https://github.com/wpgenius/shaili/releases/latest/download/shaili.zip"
       },
       "options": {
         "activate": true

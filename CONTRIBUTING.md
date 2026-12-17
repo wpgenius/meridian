@@ -6,7 +6,7 @@ Thank you for your interest in contributing. Shaili is a WordPress Full Site Edi
 
 ## Reporting Bugs
 
-1. Search [existing issues](https://github.com/wpgenius/meridian/issues) first — the bug may already be tracked.
+1. Search [existing issues](https://github.com/wpgenius/shaili/issues) first — the bug may already be tracked.
 2. Open a new issue and include:
    - WordPress version and PHP version
    - Steps to reproduce
@@ -84,8 +84,8 @@ PRs are reviewed by the maintainer. Small focused changes are easier to review a
 ## Local Development
 
 ```bash
-git clone https://github.com/wpgenius/meridian.git
-cd meridian
+git clone https://github.com/wpgenius/shaili.git
+cd shaili
 cp .env.example .env
 docker compose up -d
 ```
